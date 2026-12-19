@@ -245,10 +245,8 @@ html{scroll-padding-top:110px}
 .btn{border:0;border-radius:0;padding:11px 18px;min-height:44px;background:var(--pet);color:#fff}
 .btn.ghost{background:transparent;color:var(--pettx);border:1px solid var(--line)}
 .note{font-size:13.5px;color:var(--soft);margin-top:12px}
-.mfoods,.mbar{display:none}
-@media(max-width:860px){.calc{grid-template-columns:1fr}.sum{position:static}
- .calc>.panel:first-child{padding:12px 0 8px;border:0;background:none}
- .tabs,.foods{display:none}.mfoods{display:block}
+.mbar{display:none}
+.tabs,.foods{display:none}.mfoods{display:block}
  .mcat{margin-bottom:10px}.mcat h5{margin:0 0 6px;font-size:15px;font-weight:700;color:var(--plumtx);display:flex;justify-content:space-between}
  .mcat h5>span:last-child{font-weight:300;color:var(--soft);font-size:13px;white-space:nowrap}
  .mcat h5 .mh .rec{color:var(--pettx);font-weight:300;font-size:12.5px;white-space:normal}
@@ -268,6 +266,21 @@ html{scroll-padding-top:110px}
  .mt.on .ct{display:block}
  .mt .mn{position:absolute;top:3px;left:3px;width:26px;height:26px;border:1px solid var(--line);background:var(--bg);color:var(--plumtx);font-size:18px;line-height:22px;display:none;padding:0}
  .mt.on .mn{display:block}
+@media(min-width:861px){
+ .mcat{margin-bottom:18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+ .mcat:last-child{border-bottom:0}
+ .mcat h5{font-size:17px;margin-bottom:8px;align-items:baseline}
+ .mcat h5 .mh .rec{font-size:13.5px}
+ .mrow{grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+ .mt{min-height:120px;padding:10px 4px 6px;transition:background .25s}
+ .mt:hover{background:rgba(100,27,69,.05)}
+ .mt img{width:66px;height:66px}
+ .mt b{font-size:13px}
+ .mt small{font-size:12.5px}
+}
+
+@media(max-width:860px){.calc{grid-template-columns:1fr}.sum{position:static}
+ .calc>.panel:first-child{padding:12px 0 8px;border:0;background:none}
  .sum>.panel:first-child{display:none}
  .mbar{display:block;position:sticky;bottom:0;z-index:6;background:var(--plum);color:#fff;padding:10px 14px;margin:0 -16px;font-size:14px}
  .mrw{display:flex;align-items:center;gap:10px}
