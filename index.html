@@ -757,13 +757,18 @@ startCover();
   const r=kb.offsetWidth/2||300;rot+=(vx/r)*180/Math.PI;
   kb.style.transform=`translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,0)`;img.style.rotate=rot.toFixed(2)+'deg';
   if(Math.abs(tx-x)>.5||Math.abs(ty-y)>.5)raf=requestAnimationFrame(loop);else raf=0};
- const go=()=>{if(calm.matches)return;if(!raf)raf=requestAnimationFrame(loop)};
+ const go=()=>{if(calm.matches||touch)return;if(!raf)raf=requestAnimationFrame(loop)};
  cv.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect(),w=r.width,h=r.height;
   tx=Math.max(-w*.42,Math.min(w*.42,e.clientX-r.left-w/2));ty=Math.max(-h*.3,Math.min(h*.3,(e.clientY-r.top)-h*.47))*.5;go()});
  cv.addEventListener('pointerleave',()=>{if(!touch){tx=0;ty=0;go()}});
- const touch=matchMedia('(hover: none)').matches;
- if(touch){const wander=()=>{const w=cv.clientWidth,h=cv.clientHeight;tx=(Math.random()*2-1)*w*.28;ty=(Math.random()*2-1)*h*.08;go()};wander();setInterval(wander,2600);
-  cv.addEventListener('touchstart',e=>{const t=e.touches[0],r=cv.getBoundingClientRect(),w=r.width,h=r.height;tx=Math.max(-w*.35,Math.min(w*.35,t.clientX-r.left-w/2));ty=Math.max(-h*.15,Math.min(h*.15,(t.clientY-r.top-h*.47)*.5));go()},{passive:true});}}
+ const touch=matchMedia('(hover: none), (pointer: coarse)').matches||innerWidth<=760;
+ if(touch&&!calm.matches){let hold=0;
+  cv.addEventListener('touchstart',e=>{const t=e.touches[0],r=cv.getBoundingClientRect(),w=r.width,h=r.height;tx=Math.max(-w*.38,Math.min(w*.38,t.clientX-r.left-w/2));ty=Math.max(-h*.28,Math.min(h*.28,t.clientY-r.top-h*.47));hold=performance.now()+2200},{passive:true});
+  const roam=t=>{const w=cv.clientWidth,h=cv.clientHeight;
+   if(t>hold){tx=w*.36*Math.sin(t*.00042)+w*.06*Math.sin(t*.0011);ty=h*.24*Math.sin(t*.00067+1)+h*.04*Math.cos(t*.0013)}
+   const dx=(tx-x)*.05,dy=(ty-y)*.05;x+=dx;y+=dy;const r=kb.offsetWidth/2||200;rot+=(Math.hypot(dx,dy)*Math.sign(dx||1)/r)*180/Math.PI;
+   kb.style.transform=`translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,0)`;img.style.rotate=rot.toFixed(2)+'deg';requestAnimationFrame(roam)};
+  requestAnimationFrame(roam)}}
 // cristal: inclinación 3D y toque en celular
 {document.querySelectorAll('.fd').forEach(c=>{
  c.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.setProperty('--ry',(x*12).toFixed(2)+'deg');c.style.setProperty('--rx',(-y*12).toFixed(2)+'deg')});
