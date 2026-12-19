@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guía para la constipación</title>
+<meta name="claude:search" content="Guía alimentaria interactiva para la constipación, de una licenciada en nutrición. Incluye una calculadora de fibra diaria, un contador de vasos de agua, la escala de Bristol para identificar el tipo de deposición, alimentos con fibra soluble e insoluble, hábitos, consejos para la hinchazón y señales de alarma. Diseño en violeta ciruela, rosa y turquesa con una portada de gotas de agua que flotan alrededor del título, sobre una gran rodaja de kiwi con efecto parallax, y se juntan donde pasa el cursor.">
+<style>
+@font-face{font-family:Voguer;src:url(f/voguer.otf) format("opentype");font-weight:400;font-display:swap}
+@font-face{font-family:Voguer;src:url(f/voguer-bold.otf) format("opentype");font-weight:700;font-display:swap}
+@font-face{font-family:"Century Gothic";src:url(f/cg-light.ttf) format("truetype");font-weight:300;font-display:swap}
+@font-face{font-family:"Century Gothic";src:url(f/cg.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Century Gothic";src:url(f/cg-bold.ttf) format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Give You Glory";src:url(f/giveyouglory.ttf) format("truetype");font-display:swap}
+:root{color-scheme:light dark;--plum:#641b45;--pink:#ff98bb;--pet:#0f5064;--tq:#0ac7ab;--bg:light-dark(#f7f2f2,#1d1018);--card:light-dark(#fff,#2a1824);--ink:light-dark(#2b1422,#f7eef2);--soft:light-dark(#6a4a5c,#cdb6c3);--line:light-dark(#e8dbe1,#3d2834);--plumtx:light-dark(#641b45,#ff98bb);--pettx:light-dark(#0f5064,#5fd9c6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.6 "Century Gothic",Futura,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Century Gothic",Futura,sans-serif;font-weight:700;line-height:1.1;margin:0 0 .4em;color:var(--plumtx)}
+h2{font-size:clamp(30px,5vw,46px)}h3{font-size:22px}
+.sans{font-family:"Century Gothic",sans-serif}
+.script{font-family:"Give You Glory",cursive;font-weight:400}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.lead{color:var(--soft);max-width:62ch;margin:0 0 28px}
+button{font:inherit;cursor:pointer}
+:where(b,strong){font-weight:700}
+.em{color:var(--plumtx)}
+.hero .em,#bristol .em,#contacto .em{color:var(--pink)}
+.kw{font-family:"Give You Glory",cursive;font-weight:400;font-size:1.3em;line-height:1;color:var(--plumtx);padding:0 .08em;white-space:nowrap}
+.hero .kw,#bristol .kw,#contacto .kw{color:var(--pink)}
+:focus-visible{outline:3px solid var(--tq);outline-offset:2px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;gap:6px;align-items:center;overflow-x:auto;white-space:nowrap;padding-block:10px}
+nav.top a{color:var(--plumtx);text-decoration:none;font-size:15px;padding:8px 12px;border-radius:0;flex:none}
+nav.top a:hover{background:var(--line)}
+nav.top .brand img{height:38px;width:auto;display:block}
+:root[data-theme=dark] nav.top .brand{background:#f7f2f2;padding:4px 8px}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) nav.top .brand{background:#f7f2f2;padding:4px 8px}}
+nav.top .brand{font-family:"Century Gothic",Futura,sans-serif;font-size:17px;margin-right:auto;display:flex;gap:8px;align-items:center}
+@media(max-width:760px){
+nav.top .wrap{flex-wrap:wrap;overflow:visible;white-space:normal;justify-content:center;gap:2px 4px;padding-block:8px 6px}
+nav.top .brand{flex:0 0 100%;justify-content:center;margin:0 0 4px}
+nav.top .brand img{height:34px}
+nav.top a{font-size:13px;padding:5px 8px;background:rgba(100,27,69,.06)}
+}
+@media(max-width:380px){nav.top a{font-size:12px;padding:4px 6px}}
+html{scroll-padding-top:110px}
+.hero{background:var(--plum);color:#fff;padding:40px 0 64px;overflow:hidden}
+.hero .wrap{display:block}
+.hero{padding:56px 0}
+.hero h1{font-family:Voguer,Georgia,serif;color:#fff;font-size:clamp(40px,7vw,72px)}
+.hero h1 .script{display:block;color:var(--pink);font-size:.7em;margin-top:.15em}
+.hero p{color:#f3dbe6;max-width:70ch}
+.kiwi{width:100%;max-width:460px;justify-self:center}
+.kiwi svg{width:100%;height:auto;display:block}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}
+.tri div{background:rgba(255,255,255,.09);border-radius:0;padding:14px 16px}
+.tri b{display:block;font-family:"Century Gothic",Futura,sans-serif;font-weight:700;font-size:19px;color:var(--pink)}
+.tri span{font-size:14.5px;color:#f3dbe6;line-height:1.45;display:block}
+.tri .fx{position:relative;background:none;cursor:default;outline-offset:6px;transform-origin:50% 100%}
+.tri .fx b,.tri .fx span{position:relative;z-index:2}
+.fx .bgx{position:absolute;inset:0;z-index:1;display:block;background:rgba(255,255,255,.09);transition:background .5s}
+.fib .bgx{top:-16px;clip-path:polygon(0 16px,100% 16px,100% 100%,0 100%)}
+.agu .bgx{top:-10px;bottom:-10px}
+/* fibra: textura de fibras y grano */
+.fib .bgx::after{content:"";position:absolute;inset:0;opacity:0;transition:opacity .5s;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .85 0 0 0 0 .55 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E") 0 0/160px,repeating-linear-gradient(72deg,rgba(242,207,122,.0) 0 5px,rgba(242,207,122,.22) 5px 6px,rgba(242,207,122,0) 6px 11px),repeating-linear-gradient(-68deg,rgba(255,240,200,0) 0 9px,rgba(255,240,200,.12) 9px 10px);mix-blend-mode:screen}
+.fib:hover .bgx,.fib.on .bgx,.fib:focus-visible .bgx{background:rgba(200,160,80,.26)}
+.fib:hover .bgx::after,.fib.on .bgx::after,.fib:focus-visible .bgx::after{opacity:1}
+/* agua: reflejos de luz como en el agua + reflejo espejado */
+.agu .bgx::after{content:"";position:absolute;inset:0;opacity:0;transition:opacity .5s;background:radial-gradient(40px 14px at 20% 30%,rgba(255,255,255,.45),transparent 70%),radial-gradient(60px 18px at 70% 55%,rgba(255,255,255,.35),transparent 70%),radial-gradient(34px 12px at 45% 80%,rgba(255,255,255,.4),transparent 70%),radial-gradient(50px 16px at 85% 20%,rgba(255,255,255,.3),transparent 70%);background-size:200% 200%;mix-blend-mode:screen;animation:caus 4s ease-in-out infinite alternate paused}
+@keyframes caus{0%{background-position:0 0,100% 0,50% 100%,0 50%}50%{background-position:60% 40%,30% 80%,90% 20%,70% 100%}100%{background-position:100% 100%,0 60%,10% 0,100% 0}}
+.agu:hover .bgx,.agu.on .bgx,.agu:focus-visible .bgx{background:linear-gradient(180deg,rgba(10,199,171,.48),rgba(15,80,100,.55))}
+.agu:hover .bgx::after,.agu.on .bgx::after,.agu:focus-visible .bgx::after{opacity:1;animation-play-state:running}
+.agu::after{content:"";position:absolute;left:0;right:0;top:calc(100% + 12px);height:60%;background:linear-gradient(180deg,rgba(10,199,171,.32),transparent 85%);transform:scaleY(-1);transform-origin:top;opacity:0;transition:opacity .5s;pointer-events:none;filter:blur(1.5px);-webkit-mask:repeating-linear-gradient(180deg,#000 0 3px,rgba(0,0,0,.45) 3px 6px);mask:repeating-linear-gradient(180deg,#000 0 3px,rgba(0,0,0,.45) 3px 6px)}
+.agu:hover::after,.agu.on::after,.agu:focus-visible::after{opacity:1}
+/* movimiento: estela difuminada */
+.mov:hover .bgx,.mov.on .bgx,.mov:focus-visible .bgx{background:rgba(255,152,187,.22);box-shadow:-14px 0 14px rgba(255,152,187,.16),-30px 0 22px rgba(255,152,187,.09),-48px 0 30px rgba(255,152,187,.05)}
+.mov b,.mov span{transition:text-shadow .4s,filter .4s}
+.mov:hover b,.mov.on b,.mov:focus-visible b{text-shadow:-6px 0 4px rgba(255,152,187,.45),-14px 0 8px rgba(255,152,187,.25),-24px 0 12px rgba(255,152,187,.12)}
+.mov:hover span,.mov.on span,.mov:focus-visible span{text-shadow:-5px 0 4px rgba(255,255,255,.28),-12px 0 8px rgba(255,255,255,.14);filter:blur(.25px)}
+
+.sig{margin-top:22px;font-size:14px;color:#e8c6d6}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.kiwi{max-width:300px;order:-1}.tri{grid-template-columns:1fr}nav.top .brand img{height:30px}}
+</style>
+<nav class="top"><div class="wrap">
+<span class="brand"><img src="img/logo.png" alt="Estefanía Suárez, Licenciada en Nutrición"></span>
+<a href="#calculadora">Fibra del día</a><a href="#alimentos">Alimentos</a><a href="#habitos">Hábitos</a><a href="#hinchazon">Hinchazón</a><a href="#bristol">Tu caca</a><a href="#alarma">Alarmas</a><a href="#contacto">Contacto</a>
+</div></nav>
+
+<style>
+.cover{position:relative;background:var(--bg);overflow:hidden;min-height:min(100svh,860px);display:flex;flex-direction:column;align-items:center;text-align:center;padding:24px 16px 14px}
+.cover h1{margin:auto 0!important}
+.cover h1 .ac{position:relative;display:inline-block}
+.cover h1 .dli{display:inline-block;clip-path:inset(40% -20% 0 -20%)}
+.cover h1 .ac::after{content:"";position:absolute;left:50%;top:.02em;width:.13em;height:.24em;background:currentColor;transform:translateX(-30%) skewX(-32deg);border-radius:0 0 .03em .03em}
+.cover h1 .ai::after{top:.1em}
+
+.cover::before,.cover::after{content:"";position:absolute;z-index:0;width:min(70vw,620px);aspect-ratio:1;filter:blur(60px);opacity:.55;pointer-events:none;animation:cblob 18s ease-in-out infinite alternate}
+.cover::before{left:-12%;top:-10%;background:radial-gradient(circle,#ff98bb,transparent 65%)}
+.cover::after{right:-14%;bottom:-18%;background:radial-gradient(circle,#0ac7ab,transparent 65%);animation-delay:-9s}
+@keyframes cblob{0%{transform:translate(0,0) scale(1)}50%{transform:translate(6%,8%) scale(1.15)}100%{transform:translate(-4%,4%) scale(.95)}}
+.kring{position:absolute;left:50%;top:47%;width:min(98vw,780px);aspect-ratio:1;transform:translate(-50%,-50%);z-index:1;pointer-events:none}
+.kring svg{width:100%;height:100%;animation:kspin 60s linear infinite;overflow:visible}
+.kring text{font:700 15px "Century Gothic",sans-serif;letter-spacing:.42em;fill:var(--plumtx);opacity:.55;text-transform:uppercase}
+.kring .halo{position:absolute;inset:9%;border-radius:50%;background:radial-gradient(circle,rgba(10,199,171,.0) 55%,rgba(10,199,171,.22) 68%,transparent 72%);animation:khalo 5s ease-in-out infinite}
+@keyframes kspin{to{transform:rotate(360deg)}}
+@keyframes khalo{0%,100%{transform:scale(.97);opacity:.6}50%{transform:scale(1.04);opacity:1}}
+.cf{position:absolute;z-index:1;pointer-events:none;width:var(--w);left:var(--x);top:var(--y);transform:translate(var(--px,0),var(--py,0));transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.cf img{width:100%;display:block;filter:drop-shadow(0 16px 18px rgba(100,27,69,.22));animation:cff var(--d,7s) ease-in-out infinite;animation-delay:var(--dl,0s)}
+@keyframes cff{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-14px) rotate(calc(var(--r,0deg) + 8deg))}}
+.ckick{position:relative;z-index:3;margin-top:auto;font:700 13px "Century Gothic",sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#fff;background:var(--plum);padding:8px 16px}
+.cover h1{margin:18px 0 auto!important}
+.csub{position:relative;z-index:3;font:700 clamp(16px,2.2vw,22px) "Century Gothic",sans-serif;color:var(--plumtx);background:#ff98bb;padding:6px 14px;margin:18px 0 auto;transform:rotate(-2deg);box-shadow:6px 6px 0 #0ac7ab}
+.cscroll{position:relative;z-index:3;margin-top:14px;width:26px;height:42px;border:2px solid var(--plumtx);border-radius:14px;opacity:.7}
+.cscroll::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--plumtx);animation:csc 1.8s ease-in-out infinite}
+@keyframes csc{0%{transform:translateY(0);opacity:1}70%{transform:translateY(14px);opacity:0}100%{opacity:0}}
+.cwave{position:absolute;left:0;right:0;bottom:-1px;height:60px;z-index:4;pointer-events:none}
+.cwave path{fill:var(--plum)}
+@media(max-width:700px){.cf.hm{display:none}.kring text{font-size:20px}.ckick{font-size:11px}}
+
+.hab{font-size:1.45em}@media(max-width:600px){.hab{font-size:1.05em}}
+.clogo{display:block;height:clamp(46px,6vw,64px);width:auto;margin:14px 0 64px;filter:drop-shadow(0 0 10px rgba(247,242,242,.9)) drop-shadow(0 0 3px rgba(247,242,242,.9))}
+.cinfo{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center}
+.cover h1{text-shadow:0 2px 18px rgba(247,242,242,.55);font-family:Voguer,Georgia,serif;font-size:clamp(56px,11.5vw,138px);line-height:.95;margin:0;color:var(--plumtx);position:relative;z-index:3;max-width:none}
+.cover .by{font-size:15px;color:var(--ink);margin:14px 0 0;position:relative;z-index:3;background:rgba(247,242,242,.88);padding:4px 10px}
+.kbg{position:absolute;left:50%;top:47%;width:min(88vw,680px);aspect-ratio:1;margin:calc(min(88vw,680px)/-2) 0 0 calc(min(88vw,680px)/-2);z-index:2;pointer-events:none;will-change:transform}
+.kfl{width:100%;height:100%;animation:lev 7s ease-in-out infinite}
+.kfl img{width:100%;height:100%;object-fit:contain;display:block;filter:drop-shadow(0 30px 30px rgba(60,40,10,.18))}
+@keyframes turn{to{rotate:360deg}}
+@keyframes lev{0%,100%{translate:0 -12px}50%{translate:0 12px}}
+.cbtn{position:relative;z-index:3;display:inline-block;margin-top:14px;background:var(--plum);color:#fff;text-decoration:none;font-weight:700;padding:14px 26px}
+.cbtn:hover{background:#4c1434}
+.cfoot{position:relative;z-index:3;font-size:13px;color:var(--ink);margin:12px 0 0;background:rgba(247,242,242,.88);padding:4px 10px}
+.cfoot a{color:var(--pettx)}
+.dl{position:absolute;inset:0;pointer-events:none}
+.dl.back{z-index:1}.dl.front{z-index:4}
+.drop{position:absolute;left:0;top:0;width:var(--d);height:calc(var(--d)*1.16);margin:calc(var(--d)/-2) 0 0 calc(var(--d)/-2);border-radius:50% 50% 50% 50%/60% 60% 42% 42%;background:radial-gradient(circle at 34% 28%,rgba(255,255,255,.98) 0 8%,rgba(255,255,255,.3) 15%,transparent 28%),radial-gradient(circle at 64% 78%,rgba(255,255,255,.5) 0 6%,transparent 15%),radial-gradient(circle at 50% 55%,rgba(190,232,248,.22),rgba(70,170,210,.38) 62%,rgba(20,105,150,.7) 100%);box-shadow:inset -2px -4px 6px rgba(10,80,120,.3),inset 2px 3px 5px rgba(255,255,255,.6),0 6px 12px rgba(15,80,100,.15);will-change:transform}
+.back .drop{opacity:.75}
+</style>
+<section class="cover" id="portada">
+<div class="dl back" id="dBack"></div>
+<div class="cf " data-k="1" style="--x:8%;--y:16%;--w:130px;--r:-12deg;--d:6s;--dl:0s"><img src="img/frutillas.webp" alt=""></div><div class="cf " data-k="2" style="--x:80%;--y:12%;--w:110px;--r:10deg;--d:7s;--dl:-2s"><img src="img/arandanos.webp" alt=""></div><div class="cf hm" data-k="3" style="--x:5%;--y:62%;--w:120px;--r:8deg;--d:8s;--dl:-1s"><img src="img/ciruelas.webp" alt=""></div><div class="cf hm" data-k="1" style="--x:84%;--y:58%;--w:120px;--r:-6deg;--d:6.5s;--dl:-3s"><img src="img/chia.webp" alt=""></div><div class="cf " data-k="2" style="--x:16%;--y:82%;--w:100px;--r:14deg;--d:7.5s;--dl:-4s"><img src="img/manzana.webp" alt=""></div><div class="cf " data-k="3" style="--x:74%;--y:80%;--w:130px;--r:-10deg;--d:8.5s;--dl:-1.5s"><img src="img/avena.webp" alt=""></div><div class="cf hm" data-k="1" style="--x:26%;--y:6%;--w:90px;--r:6deg;--d:6s;--dl:-5s"><img src="img/frutos-secos.webp" alt=""></div><div class="cf hm" data-k="2" style="--x:64%;--y:4%;--w:90px;--r:-14deg;--d:7s;--dl:-2.5s"><img src="img/pera.webp" alt=""></div>
+<div class="kbg" id="kbg" aria-hidden="true"><div class="kfl"><img src="img/kiwi-rodaja.webp" alt="" draggable="false"></div></div>
+<span class="ckick">Guía alimentaria</span>
+<h1 aria-label="Guía alimentaria para la constipación"><span aria-hidden="true">para la<br>constipaci<span class="ac">o</span>n</span></h1>
+<div class="cinfo">
+<img class="clogo" src="img/logo.png" alt="Lic. Estefanía Suárez, Licenciada en Nutrición">
+</div>
+<div class="dl front" id="dFront"></div>
+<svg class="cwave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 C240,0 480,60 720,32 C960,4 1200,56 1440,24 L1440,60 L0,60 Z"/></svg>
+</section>
+<header class="hero"><div class="wrap">
+<div>
+<h2 style="color:#fff">Tres cambios que <span class="script" style="display:inline;color:var(--pink)">mueven</span> tu intestino</h2>
+<p>La constipación es la dificultad o la baja frecuencia para evacuar, muchas veces con esfuerzo excesivo o con la sensación de no haber terminado. La buena noticia: en la mayoría de los casos mejora con <b class="em">tres cambios</b> sostenidos.</p>
+<div class="tri">
+<div class="fx fib" tabindex="0"><i class="bgx" aria-hidden="true"></i><b>Fibra</b><span>25 a 30 g por día, sumada de a poco a lo largo de 2–3 semanas.</span></div>
+<div class="fx agu" tabindex="0"><i class="bgx" aria-hidden="true"></i><b>Agua</b><span>La fibra sin agua es cemento seco. Orina amarillo claro = vas bien.</span></div>
+<div class="fx mov" tabindex="0"><i class="bgx" aria-hidden="true"></i><b>Movimiento</b><span>30 minutos de caminata diaria estimulan el peristaltismo.</span></div>
+</div>
+
+</div>
+
+</div>
+</div></header>
+
+<style>
+.calc{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:24px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:0;padding:22px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.tabs button{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:0;padding:9px 16px;min-height:44px}
+.rec{font-size:12.5px;font-weight:300;opacity:.85;white-space:nowrap}
+.tabs button[aria-pressed=true]{background:var(--pet);border-color:var(--pet);color:#fff}
+.foods{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.food{display:grid;grid-template-columns:56px minmax(0,1fr);grid-template-rows:auto auto;column-gap:12px;row-gap:8px;align-items:center;border:1px solid var(--line);border-radius:0;padding:10px 12px}
+.food .ph{width:56px;height:56px;object-fit:contain;display:block;grid-row:1/3;filter:drop-shadow(0 7px 5px rgba(60,30,20,.28));animation:bob 3.4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(-3px) rotate(-3deg)}50%{transform:translateY(3px) rotate(3deg)}}
+.food:hover .ph{animation-duration:1.4s}
+.food small{display:block;line-height:1.35}
+.food .ctr{grid-column:2;justify-self:start}
+.food .ph.no{background:transparent}
+.food b{font-weight:700;display:block;line-height:1.3}
+.food small{color:var(--soft);font-size:13.5px}
+.food.on{border-color:var(--tq);background:light-dark(#eafaf6,#13302e)}
+.ctr{display:flex;align-items:center;gap:6px}
+.ctr button{width:40px;height:40px;border-radius:0;border:0;background:var(--plum);color:#fff;font-size:20px;line-height:1}
+.ctr button.m{background:transparent;color:var(--plumtx);border:1px solid var(--line)}
+.ctr span{width:22px;text-align:center}
+.sum{position:sticky;top:76px;display:grid;gap:14px}
+.sumh{font-size:16px;margin:0 0 6px;color:var(--soft)}
+.aguap{background:light-dark(#f0fbf9,#10292b);border-color:light-dark(#c9eee7,#1d4a48)}
+.big{font-family:"Century Gothic",Futura,sans-serif;font-weight:700;font-size:64px;line-height:1;color:var(--plumtx)}
+.big small{font-size:22px;color:var(--soft)}
+.bar{height:16px;border-radius:0;background:var(--line);position:relative;margin:14px 0 6px;overflow:hidden}
+.bar i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,var(--pink),var(--tq));border-radius:0;transition:width .35s}
+.bar::after{content:"";position:absolute;left:83.3%;top:0;bottom:0;width:2px;background:var(--ink);opacity:.35}
+.msg{font-size:15px;color:var(--soft);min-height:3.2em}
+.glasses{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 10px;margin:12px 0 6px;max-width:300px}
+.glasses button{position:relative;border:0;background:none;padding:0;aspect-ratio:4/5;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.glasses button::before{content:"";position:absolute;left:12%;right:12%;bottom:8%;height:62%;background:radial-gradient(closest-side,rgba(10,199,171,.55),rgba(10,199,171,0));opacity:0;transition:opacity .4s;z-index:0}
+.glasses img{position:relative;z-index:1;width:100%;height:100%;object-fit:contain;display:block;filter:grayscale(1) opacity(.38);transition:filter .45s,transform .3s}
+.glasses button:hover img{filter:grayscale(.4) opacity(.7)}
+.glasses .on::before{opacity:1}
+.glasses .on img{filter:drop-shadow(0 0 6px rgba(10,199,171,.75)) drop-shadow(0 6px 6px rgba(15,80,100,.25)) saturate(1.3) brightness(1.04)}
+.glasses .pop img{animation:gpop .55s cubic-bezier(.3,1.6,.5,1)}
+.glasses .pop::after{content:"";position:absolute;left:50%;top:22%;width:20%;height:9%;border:2px solid #0ac7ab;border-radius:50%;transform:translate(-50%,-50%);z-index:2;animation:gring .7s ease-out forwards}
+@keyframes gpop{0%{transform:scale(.8) translateY(6px)}60%{transform:scale(1.12) translateY(-4px)}100%{transform:none}}
+@keyframes gring{to{width:110%;height:34%;opacity:0}}
+.glasses.full button img{animation:gwave 1.2s ease-in-out}
+.glasses.full button:nth-child(2) img{animation-delay:.08s}.glasses.full button:nth-child(3) img{animation-delay:.16s}.glasses.full button:nth-child(4) img{animation-delay:.24s}.glasses.full button:nth-child(5) img{animation-delay:.32s}.glasses.full button:nth-child(6) img{animation-delay:.4s}.glasses.full button:nth-child(7) img{animation-delay:.48s}.glasses.full button:nth-child(8) img{animation-delay:.56s}
+@keyframes gwave{0%,100%{transform:none}40%{transform:translateY(-8px) rotate(-4deg)}}
+.amin{margin:14px 0 0;padding:12px 14px;background:rgba(255,255,255,.14);border-left:3px solid #ff98bb;color:#eafaf7;font-size:15px;line-height:1.45;backdrop-filter:blur(6px)}.amin b{color:#fff}
+.wmsg{font-size:14.5px;color:var(--pettx);min-height:1.4em;margin:0}
+.aguab{position:relative;overflow:hidden;margin-top:30px;background:linear-gradient(160deg,#0f5064 0%,#0b4050 55%,#082f3c 100%);color:#fff;isolation:isolate;box-shadow:0 24px 50px rgba(15,80,100,.28)}
+.aguab .lvl{position:absolute;left:0;right:0;bottom:0;height:6%;background:linear-gradient(180deg,rgba(10,199,171,.55),rgba(10,199,171,.25));transition:height 1.1s cubic-bezier(.2,.8,.3,1);z-index:0}
+.aguab .lvl i{position:absolute;left:0;width:200%;height:26px;top:-24px;background:radial-gradient(28px 14px at 28px 26px,rgba(10,199,171,.55) 98%,transparent) 0 0/56px 26px repeat-x;animation:aw 6s linear infinite}
+.aguab .lvl .wv2{top:-18px;opacity:.5;background-size:80px 22px;animation-duration:9s;animation-direction:reverse}
+@keyframes aw{to{transform:translateX(-50%)}}
+.aguab .caus{position:absolute;inset:0;z-index:1;pointer-events:none;mix-blend-mode:screen;opacity:.55;background:radial-gradient(90px 30px at 15% 70%,rgba(255,255,255,.22),transparent 70%),radial-gradient(140px 40px at 60% 85%,rgba(255,255,255,.18),transparent 70%),radial-gradient(70px 26px at 85% 60%,rgba(255,255,255,.2),transparent 70%),radial-gradient(110px 30px at 35% 95%,rgba(255,255,255,.16),transparent 70%);background-size:160% 160%;animation:caus2 7s ease-in-out infinite alternate}
+@keyframes caus2{to{background-position:60% 40%,10% 70%,90% 20%,40% 0}}
+.aguin{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:28px;align-items:center;padding:34px 34px 38px}
+.aguab h3{color:#fff;font-size:clamp(30px,4vw,44px);margin:0}
+.aguab h3 .script{display:block;color:var(--pink);font-size:.62em;margin-top:6px;font-weight:400}
+.asub{margin:6px 0 0;font-size:17px;color:#cfe6ea}
+.acount{font-size:18px;margin:14px 0 4px;color:#cfe6ea}.acount b{font-size:40px;color:#fff;margin-right:4px}
+.aguab .wmsg{color:#d9f5f0;font-size:16px;line-height:1.5;min-height:3em}.aguab .wmsg b{color:#9fe8dc}
+.aguab .glasses{grid-template-columns:repeat(4,minmax(0,1fr));max-width:520px;justify-self:end;width:100%;gap:10px 16px;margin:0}
+.aguab .glasses img{filter:grayscale(.3) brightness(1.6) opacity(.5)}
+.aguab .glasses button:hover img{filter:grayscale(0) brightness(1.5) opacity(.85)}
+.aguab .glasses .on img{filter:drop-shadow(0 0 10px rgba(10,199,171,.95)) drop-shadow(0 8px 8px rgba(0,0,0,.25)) saturate(1.4) brightness(1.1)}
+.aguab .glasses button::before{background:radial-gradient(closest-side,rgba(10,199,171,.75),rgba(10,199,171,0))}
+@media(max-width:760px){.aguin{grid-template-columns:1fr;padding:26px 20px 30px;gap:18px}}
+
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.midrow{margin:0}.midrow .btn{flex:1 1 auto;white-space:nowrap;padding:11px 12px;font-size:15px}
+.btn{border:0;border-radius:0;padding:11px 18px;min-height:44px;background:var(--pet);color:#fff}
+.btn.ghost{background:transparent;color:var(--pettx);border:1px solid var(--line)}
+.note{font-size:13.5px;color:var(--soft);margin-top:12px}
+.mfoods,.mbar{display:none}
+@media(max-width:860px){.calc{grid-template-columns:1fr}.sum{position:static}
+ .calc>.panel:first-child{padding:12px 0 8px;border:0;background:none}
+ .tabs,.foods{display:none}.mfoods{display:block}
+ .mcat{margin-bottom:10px}.mcat h5{margin:0 0 6px;font-size:15px;font-weight:700;color:var(--plumtx);display:flex;justify-content:space-between}
+ .mcat h5>span:last-child{font-weight:300;color:var(--soft);font-size:13px;white-space:nowrap}
+ .mcat h5 .mh .rec{color:var(--pettx);font-weight:300;font-size:12.5px;white-space:normal}
+ .mrow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:2px 0 6px}
+ .mt{position:relative;min-height:96px;background:none;border:0;padding:8px 2px 4px;text-align:center;cursor:pointer;font:inherit;color:inherit}
+ .mt.on img{filter:drop-shadow(0 0 8px rgba(10,199,171,.7)) drop-shadow(0 6px 5px rgba(60,30,20,.25))}
+ .mt.on b{color:var(--pettx)}
+ .mt img{width:52px;height:52px;object-fit:contain;display:block;margin:0 auto 4px;filter:drop-shadow(0 7px 5px rgba(60,30,20,.28));transition:transform .3s cubic-bezier(.3,1.6,.5,1),filter .3s}
+ .mt:hover img,.mt:active img{transform:translateY(-5px) rotate(-6deg) scale(1.08)}
+ .mt.bump img{animation:tbump .45s cubic-bezier(.3,1.6,.5,1)}
+ @keyframes tbump{40%{transform:translateY(-8px) scale(1.15) rotate(6deg)}}
+ .mt .pl{position:absolute;top:4px;right:6px;width:22px;height:22px;background:var(--plum);color:#fff;font-size:17px;line-height:22px;font-weight:700}
+ .mt.on .pl{display:none}
+ .mt b{display:block;font-size:11.5px;line-height:1.15;min-height:2.3em;font-weight:700;overflow-wrap:anywhere;hyphens:auto}
+ .mt small{display:block;font-size:12px;color:var(--pettx);font-weight:700}
+ .mt .ct{position:absolute;top:4px;right:6px;min-width:22px;height:22px;background:var(--plum);color:#fff;font-size:13px;font-weight:700;line-height:22px;display:none}
+ .mt.on .ct{display:block}
+ .mt .mn{position:absolute;top:3px;left:3px;width:26px;height:26px;border:1px solid var(--line);background:var(--bg);color:var(--plumtx);font-size:18px;line-height:22px;display:none;padding:0}
+ .mt.on .mn{display:block}
+ .sum>.panel:first-child{display:none}
+ .mbar{display:block;position:sticky;bottom:0;z-index:6;background:var(--plum);color:#fff;padding:10px 14px;margin:0 -16px;font-size:14px}
+ .mrw{display:flex;align-items:center;gap:10px}
+ .mbar small{display:block;color:#f3dbe6;font-size:12.5px;margin-top:4px;line-height:1.3}
+ .mbar b{font-size:18px;white-space:nowrap}.mtr{flex:1;height:8px;background:rgba(255,255,255,.25);position:relative;overflow:hidden}
+ .mtr i{position:absolute;inset:0 auto 0 0;width:0;background:linear-gradient(90deg,var(--pink),var(--tq));transition:width .35s}
+ .mw{white-space:nowrap;color:#f3dbe6}}
+</style>
+<section id="calculadora" style="padding-bottom:28px"><div class="wrap">
+<h2>¿Cuánta fibra sumaste hoy?</h2>
+<p class="lead">Tocá <b>+</b> en lo que comiste o pensás comer. La meta es llegar a <b class="em" style="white-space:nowrap">25–30 g</b> por día. Si hoy estás lejos, no pasa nada: subí de a poco para evitar gases y acompañá siempre con <b class="em">agua</b>.</p>
+
+
+<style>
+.plan{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) minmax(0,1.1fr);gap:14px;margin:4px 0 34px}
+.plan::before{content:"";position:absolute;left:4%;right:18%;top:62px;border-top:2px dashed light-dark(#d9c4cf,#5a3a4c);z-index:0}
+.pm{position:relative;z-index:1;text-align:center;padding:0 6px 14px;transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+.pm:hover{transform:translateY(-6px)}
+.pph{display:flex;justify-content:center;height:124px;align-items:center;margin-bottom:6px}
+.pph img{width:78px;height:78px;object-fit:contain;filter:drop-shadow(0 10px 8px rgba(60,30,20,.25));animation:bob 3.6s ease-in-out infinite}
+.pph img+img{margin-left:-22px;margin-top:30px}.pph img+img+img{margin-top:-10px}
+.pm .ml{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.02em;color:#fff;background:var(--plum);padding:3px 10px;margin-bottom:8px}
+.pm:nth-child(even) .ml{background:var(--pet)}
+.pm p{margin:0 0 6px;font-size:15px;line-height:1.35}
+.pm .pg{font-weight:700;font-size:28px;color:var(--pettx);line-height:1}.pm .pg small{font-size:14px;font-weight:300}
+.ptot{position:relative;z-index:1;background:linear-gradient(160deg,var(--plum),#4c1434);color:#fff;padding:20px 18px;display:grid;align-content:center;gap:6px;box-shadow:0 18px 36px rgba(100,27,69,.25)}
+.ptot span{font-size:14px;color:#f3dbe6}.ptot b{font-size:52px;line-height:1}.ptot b small{font-size:20px;font-weight:300}
+.ptot p{margin:0;font-size:13.5px;color:#e8c6d6}
+.ptot button{margin-top:8px;border:0;background:var(--pink);color:#2b1422;font:700 15px "Century Gothic",sans-serif;padding:11px 14px;cursor:pointer}
+.ptot button:hover{background:#fff}
+.planh{font-size:clamp(22px,3vw,28px);margin:6px 0 4px}
+.plans{margin:0 0 10px;color:var(--soft)}
+.calch{margin:8px 0 14px}
+@media(max-width:900px){.plan{grid-template-columns:repeat(2,minmax(0,1fr))}.plan::before{display:none}.ptot{grid-column:1/-1;grid-template-columns:auto 1fr;align-items:center;column-gap:16px}.ptot span,.ptot p,.ptot button{grid-column:2}.ptot b{grid-row:1/4}.pph{height:100px}.pph img{width:64px;height:64px}}
+</style>
+<h3 class="planh">Cómo organizar tus comidas del día</h3>
+<p class="plans">Combinando porciones simples de unos 3 g llegás a la meta sin contar nada.</p>
+<div class="plan">
+<div class="pm"><div class="pph"><img src="img/manzana.webp" alt=""><img src="img/pan-integral.webp" alt="" style="animation-delay:-1s"></div><span class="ml">Desayuno</span><p>1 fruta + 1 porción de cereal integral</p><div class="pg">6 <small>g</small></div></div>
+<div class="pm"><div class="pph"><img src="img/zanahoria.webp" alt="" style="animation-delay:-.5s"><img src="img/cebolla.webp" alt="" style="animation-delay:-1.6s"></div><span class="ml">Almuerzo</span><p>½ plato de verduras crudas</p><div class="pg">6 <small>g</small></div></div>
+<div class="pm"><div class="pph"><img src="img/naranja.webp" alt="" style="animation-delay:-2s"><img src="img/crackers.webp" alt="" style="animation-delay:-.8s"></div><span class="ml">Merienda</span><p>1 fruta + 1 porción de cereal integral</p><div class="pg">6 <small>g</small></div></div>
+<div class="pm"><div class="pph"><img src="img/kiwi.webp" alt="" style="animation-delay:-1.2s"><img src="img/brocoli.webp" alt="" style="animation-delay:-.3s"><img src="img/zapallo.webp" alt="" style="animation-delay:-2.4s"></div><span class="ml">Cena</span><p>1 fruta + ½ plato de verduras cocidas</p><div class="pg">9 <small>g</small></div></div>
+<div class="ptot"><span>Total del día</span><b>27 <small>g</small></b><p>Sin contar legumbres ni semillas, que suman todavía más.</p><button type="button" id="ej2">Ver otro día modelo</button></div>
+</div>
+<h3 class="planh calch">¿Te animás a registrar cuánta fibra consumiste hoy?</h3>
+<div class="calc">
+<div class="panel">
+<div class="tabs" id="tabs"></div>
+<div class="foods" id="foods"></div>
+<div class="mfoods" id="mfoods"></div>
+<p class="note">Valores aproximados por porción casera, redondeados al medio gramo.</p>
+</div>
+<div class="mbar" id="mbar" aria-live="polite"><div class="mrw"><b><span id="mtot">0</span> g de fibra</b><span class="mtr"><i id="mfill"></i></span><span class="mw">Agua <span id="mgn">0</span>/8</span></div><small id="mmsg"></small></div>
+<aside class="sum">
+<div class="panel">
+<h3 class="sumh">Tu fibra de hoy</h3>
+<div class="big"><span id="tot">0</span> <small>g de fibra</small></div>
+<div class="bar"><i id="fill" style="width:0"></i></div>
+<p class="msg" id="msg"></p>
+</div>
+<div class="row midrow"><button class="btn" id="ej">Ver un día modelo</button><button class="btn ghost" id="rs">Empezar de cero</button></div>
+
+</aside>
+</div>
+<div class="aguab" id="aguab">
+<div class="lvl" id="lvl"><i class="wv1"></i><i class="wv2"></i></div>
+<div class="caus" aria-hidden="true"></div>
+<div class="aguin">
+<div class="atx"><h3>Agua</h3><p class="asub">Marcá cuántos vasos tomás al día</p><p class="acount"><b id="gn">0</b> de 8 vasos</p><p class="wmsg" id="wmsg"></p><p class="amin"><b>Sumá agua mineral</b> rica en magnesio: entre ½ y 1½ litro por día ayuda a ablandar y a evacuar. Fijate en la etiqueta y elegí la de mayor contenido de minerales.</p></div>
+<div class="glasses" id="glasses"></div>
+</div>
+</div>
+</div></section>
+
+
+
+<style>
+.sol{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+@media(max-width:900px){.sol{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}}
+.sc{position:relative;overflow:hidden;background:none;border:0;min-height:0;isolation:isolate;cursor:pointer;-webkit-tap-highlight-color:transparent;outline-offset:3px}
+.sc::before{content:'';position:absolute;inset:0;z-index:-1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='160' viewBox='0 0 240 160' fill='none' stroke-linecap='round'%3E%3Cpath d='M0 30 C40 10 80 50 120 30 S200 10 240 30' stroke='%23ff98bb' stroke-width='1.2' opacity='.7'/%3E%3Cpath d='M0 60 C40 80 80 40 120 60 S200 80 240 60' stroke='%230ac7ab' stroke-width='1' opacity='.6'/%3E%3Cpath d='M0 92 C40 72 80 112 120 92 S200 72 240 92' stroke='%23ff98bb' stroke-width='.8' opacity='.55'/%3E%3Cpath d='M0 122 C40 142 80 102 120 122 S200 142 240 122' stroke='%230ac7ab' stroke-width='1.2' opacity='.5'/%3E%3Cpath d='M0 148 C40 132 80 160 120 148 S200 132 240 148' stroke='%23641b45' stroke-width='.7' opacity='.35'/%3E%3C/svg%3E") 0 50%/240px 160px repeat;opacity:.35;animation:fib 14s linear infinite;transition:opacity .4s}
+.sc:hover::before{opacity:.8;animation-duration:5s}
+@keyframes fib{to{background-position:-240px 50%}}
+.scf{display:grid;justify-items:center;text-align:center;gap:4px;padding:16px 8px 14px;height:100%;align-content:center}
+.scf h3{font-size:16px;margin:0}
+.scf img{width:84px;height:76px;object-fit:contain;filter:drop-shadow(0 12px 10px rgba(60,30,20,.25));animation:bob 3.6s ease-in-out infinite;transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+.sc:hover .scf img{transform:scale(1.1) rotate(-6deg)}
+.sch{font-size:12px;color:var(--soft);margin-top:2px}
+.sc .g small{display:block;font-size:12.5px;margin-top:2px;font-weight:300}
+.sc.open{grid-column:1/-1;min-height:190px}
+.sc.open .scf{display:none}
+.sc.open .gel{position:relative;inset:auto}
+.gel{grid-template-columns:auto minmax(0,1fr)}
+.gel img{grid-row:1/5;width:110px;height:100px;object-fit:contain;filter:drop-shadow(0 10px 10px rgba(0,0,0,.35));margin-right:16px}
+@media(max-width:600px){.gel{grid-template-columns:60px minmax(0,1fr);gap:8px 12px;padding:18px 16px}.gel img{grid-row:auto;width:60px;height:56px;margin:0}.gel h3{align-self:center}.gel p,.gel .sch{grid-column:1/-1}}
+.gel{position:absolute;inset:0;display:grid;align-content:center;gap:10px;padding:22px 20px;color:#fff;background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.18),transparent 40%),linear-gradient(160deg,#7a2456,#641b45 60%,#4c1434);clip-path:circle(0% at 50% 100%);transition:clip-path .75s cubic-bezier(.2,.8,.3,1)}
+.gel h3{color:var(--pink);margin:0}.sc .gel p{color:#fff}.sc .gel .how{color:#f3dbe6;border-top-color:rgba(255,255,255,.3)}.gel .sch{color:#e8c6d6}
+.sc.open .gel{clip-path:circle(150% at 50% 100%)}
+.sc.open{animation:jelly .8s ease-out}
+
+.isol .sc::before{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120' stroke-linecap='round'%3E%3Cg stroke='%230ac7ab' stroke-width='1.1' opacity='.6'%3E%3Cpath d='M10 110 L40 10'/%3E%3Cpath d='M50 118 L80 18'/%3E%3Cpath d='M90 112 L118 20'/%3E%3C/g%3E%3Cg stroke='%23ff98bb' stroke-width='.9' opacity='.6'%3E%3Cpath d='M28 116 L56 26'/%3E%3Cpath d='M68 110 L98 12'/%3E%3C/g%3E%3Cpath d='M0 90 L22 18' stroke='%230f5064' stroke-width='.7' opacity='.35'/%3E%3C/svg%3E") 0 0/120px 120px repeat;animation:brs 10s linear infinite}
+@keyframes brs{to{background-position:120px 0}}
+.isol .gel{background:radial-gradient(circle at 80% 20%,rgba(255,255,255,.16),transparent 40%),linear-gradient(120deg,#13667d,#0f5064 55%,#0a3a49);clip-path:polygon(0 0,0 0,-30% 100%,0 100%);transition:clip-path .7s cubic-bezier(.2,.8,.3,1)}
+.isol .sc.open .gel{clip-path:polygon(0 0,130% 0,100% 100%,-30% 100%)}
+.isol .gel h3{color:#9fe8dc}
+.isol .sc.open{animation:sweep .7s ease-out}
+@keyframes sweep{0%{transform:none}30%{transform:skewX(-6deg) translateX(6px)}60%{transform:skewX(3deg) translateX(-3px)}100%{transform:none}}
+@keyframes jelly{0%{transform:none}25%{transform:scale(1.04,.96)}45%{transform:scale(.97,1.03)}65%{transform:scale(1.02,.98)}85%{transform:scale(.995,1.005)}100%{transform:none}}
+.sc .g{font-family:"Century Gothic",Futura,sans-serif;font-weight:700;font-size:22px;color:var(--pettx);line-height:1}
+.sc .g small{font-size:15px;color:var(--soft);font-family:"Century Gothic",sans-serif}
+.sc p{margin:0;font-size:15.5px}
+.sc .how{color:var(--soft);font-size:14.5px;border-top:1px dashed var(--line);padding-top:8px}
+.two{display:grid;grid-template-columns:1fr;gap:48px;margin-top:56px}
+.two>div:last-child{max-width:760px}
+.intro{border-left:4px solid var(--tq);padding-left:16px;margin-bottom:22px;color:var(--soft)}
+.ins{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.ins li{background:var(--card);border:1px solid var(--line);border-radius:0;padding:12px 16px}
+.ins b{color:var(--plumtx);font-weight:700;font-family:"Century Gothic",Futura,sans-serif;font-size:18px}
+@media(max-width:800px){.two{grid-template-columns:1fr}}
+</style>
+<section id="alimentos" style="padding-top:40px"><div class="wrap">
+<style>
+.kstar{position:relative;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center;gap:36px;margin:0 0 56px;padding:36px 40px;background:linear-gradient(120deg,#641b45,#3f0f2b);color:#fff;overflow:hidden}
+.kstar::before{content:"";position:absolute;right:-10%;top:-40%;width:60%;aspect-ratio:1;background:radial-gradient(circle,rgba(10,199,171,.35),transparent 65%);animation:cblob 14s ease-in-out infinite alternate}
+.kstar::after{content:"";position:absolute;left:-8%;bottom:-50%;width:45%;aspect-ratio:1;background:radial-gradient(circle,rgba(255,152,187,.3),transparent 65%)}
+.kvis{position:relative;z-index:1;display:grid;place-items:center}
+.kvis img{width:min(100%,330px);display:block;animation:kroll 30s linear infinite;filter:drop-shadow(0 24px 30px rgba(0,0,0,.4))}
+.kvis .kbadge{position:absolute;right:4%;top:6%;width:96px;height:96px;border-radius:50%;background:#ff98bb;color:#641b45;display:grid;place-items:center;text-align:center;font:700 13px/1.15 "Century Gothic",sans-serif;transform:rotate(12deg);box-shadow:0 8px 20px rgba(0,0,0,.25);animation:kbd 3s ease-in-out infinite}
+@keyframes kroll{to{transform:rotate(360deg)}}
+@keyframes kbd{0%,100%{transform:rotate(12deg) scale(1)}50%{transform:rotate(6deg) scale(1.08)}}
+.ktx{position:relative;z-index:1}
+.ktag{display:inline-block;font:700 12px "Century Gothic",sans-serif;letter-spacing:.25em;text-transform:uppercase;background:#0ac7ab;color:#0f3a44;padding:6px 12px;margin-bottom:14px}
+.ktx h2{color:#fff;margin:0 0 12px;font-size:clamp(30px,4vw,44px)}
+.ktx h2 span{color:#ff98bb}
+.ktx p{color:rgba(255,255,255,.88);margin:0 0 18px}
+.kfacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.kfacts div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);padding:14px;backdrop-filter:blur(6px);transition:transform .3s,background .3s}
+.kfacts div:hover{transform:translateY(-4px);background:rgba(255,255,255,.14)}
+.kfacts b{display:block;font-size:26px;color:#ff98bb;line-height:1.1}
+.kfacts span{font-size:14px;color:rgba(255,255,255,.85)}
+@media(max-width:860px){.kstar{grid-template-columns:1fr;padding:28px 20px;gap:18px;text-align:left}.kvis img{width:220px}.kvis .kbadge{width:78px;height:78px;font-size:11px;right:12%}}
+@media(max-width:480px){.kfacts{grid-template-columns:1fr}.kfacts b{display:inline;font-size:22px;margin-right:8px}}
+</style>
+<div class="kstar" id="kiwi">
+<div class="kvis"><img src="img/kiwi-rodaja.webp" alt="Rodaja de kiwi"><span class="kbadge">El alimento<br>estrella</span></div>
+<div class="ktx">
+<span class="ktag">Respaldado por la evidencia</span>
+<h2>El kiwi, <span>tu aliado número uno</span></h2>
+<p>Es el alimento con <b>mejor evidencia</b> para mejorar la constipación. Su fibra retiene mucha agua, da volumen y ablanda las heces, y suele caer mejor que los suplementos. Sirve el verde o el amarillo, con o sin cáscara (con cáscara suma más fibra).</p>
+<div class="kfacts">
+<div><b>2 a 3</b><span>kiwis por día</span></div>
+<div><b>4 semanas</b><span>como mínimo, todos los días</span></div>
+<div><b>Con cáscara</b><span>suma más fibra (lavalo bien)</span></div>
+</div>
+</div>
+</div>
+<h2>Fibra soluble <span class="script" style="color:var(--pink)">el gel que ablanda</span></h2>
+<p class="intro">Atrapa agua y forma un <b class="em">gel</b>: ablanda y da volumen a las heces. Además fermenta en el colon y alimenta a las bacterias beneficiosas (es prebiótica), ayuda a bajar la absorción de colesterol y modera la subida de glucosa.</p>
+<div class="sol" id="sol"></div>
+
+<div class="two">
+<div>
+<h2 style="font-size:clamp(26px,4vw,38px)">Fibra insoluble <span class="script" style="color:var(--tq)">la escoba</span></h2>
+<p class="intro">No se disuelve en agua ni forma gel. Suma peso y volumen y <b class="em">acelera el tránsito</b>: su efecto laxante es más directo. Está sobre todo en la cáscara, las semillas y los cereales integrales.</p>
+<div class="sol isol" id="isol"></div>
+</div>
+
+</div>
+</div></section>
+
+<style>
+#habitos{position:relative;overflow:hidden;background:linear-gradient(180deg,light-dark(#fbe7ef,#2a1520),light-dark(#f7f2f2,#1d1018))}
+#habitos::before,#habitos::after{content:"";position:absolute;border-radius:50%;filter:blur(60px);opacity:.45;pointer-events:none}
+#habitos::before{width:420px;height:420px;left:-120px;top:-80px;background:#ff98bb}
+#habitos::after{width:380px;height:380px;right:-100px;bottom:-60px;background:#0ac7ab;opacity:.28}
+#habitos .wrap{position:relative;z-index:1}
+#habitos h2{text-align:center}
+#habitos .lead{text-align:center;margin:0 auto 40px}
+.hbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 24px}
+.hb{text-align:center;cursor:default}
+.hbi{position:relative;height:190px;display:grid;place-items:center;margin-bottom:12px}
+.hbi .blob{position:absolute;width:150px;height:150px;border-radius:50%;transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.hb.t .blob{background:radial-gradient(circle at 35% 30%,#7ee8d6,#0ac7ab 70%);box-shadow:0 18px 40px rgba(10,199,171,.35)}
+.hb.p .blob{background:radial-gradient(circle at 35% 30%,#ffd1e0,#ff98bb 70%);box-shadow:0 18px 40px rgba(255,152,187,.4)}
+.hbi img{position:relative;width:170px;height:170px;object-fit:contain;filter:drop-shadow(0 16px 14px rgba(43,20,34,.25));animation:hfl 4.2s ease-in-out infinite;transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+@keyframes hfl{0%,100%{translate:0 -6px}50%{translate:0 6px}}
+.hb:hover .blob{transform:scale(1.18)}
+.hb:hover img{transform:scale(1.1) rotate(-6deg)}
+.hb h3{font-size:19px;margin:0 0 6px}
+.hb p{margin:0 auto;font-size:15px;color:var(--soft);max-width:30ch;line-height:1.5}
+@media(max-width:900px){.hbs{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px}.hbi{height:150px}.hbi img{width:130px;height:130px}.hbi .blob{width:116px;height:116px}.hb h3{font-size:17px}.hb p{font-size:14px}}
+</style>
+<section id="habitos"><div class="wrap">
+<h2>Hábitos que hacen la diferencia</h2>
+<p class="lead">La comida es la base, pero el intestino también responde a <b class="em">horarios, postura y movimiento</b>.</p>
+<div class="hbs"><article class="hb p"><div class="hbi"><span class="blob"></span><img src="img/h-reloj.webp" alt="" loading="lazy" style="animation-delay:-0.00s"></div><h3>Aprovechá el reflejo</h3><p>El colon se activa al despertar y después de comer, sobre todo tras el desayuno. Date 10 minutos tranquilos y no postergues las ganas: ignorarlas debilita la señal.</p></article><article class="hb p"><div class="hbi"><span class="blob"></span><img src="img/h-banquito.webp" alt="" loading="lazy" style="animation-delay:-0.55s"></div><h3>Pies en alto</h3><p>Apoyá los pies en un banquito: las rodillas quedan más altas que la cadera, se relaja el músculo puborrectal y la salida queda más recta.</p></article><article class="hb t"><div class="hbi"><span class="blob"></span><img src="img/h-vaso-azul.webp" alt="" loading="lazy" style="animation-delay:-1.10s"></div><h3>Agua repartida</h3><p>Al menos 8 vasos por día. Un vaso al levantarte ayuda a activar el reflejo.</p></article><article class="hb t"><div class="hbi"><span class="blob"></span><img src="img/h-zapatillas.webp" alt="" loading="lazy" style="animation-delay:-1.65s"></div><h3>Movete todos los días</h3><p>30 minutos de caminata, bici o baile. Lo moderado alcanza para estimular el intestino.</p></article><article class="hb p"><div class="hbi"><span class="blob"></span><img src="img/h-espiga.webp" alt="" loading="lazy" style="animation-delay:-2.20s"></div><h3>De a poco con la fibra</h3><p>Subí unos 5 g por semana: así el intestino se adapta sin gases ni hinchazón.</p></article><article class="hb t"><div class="hbi"><span class="blob"></span><img src="img/h-legumbres-bolsa.webp" alt="" loading="lazy" style="animation-delay:-2.75s"></div><h3>Legumbres 2 a 3 veces por semana</h3><p>En guisos, ensaladas, hamburguesas o rellenos. Remojadas y bien cocidas caen mejor.</p></article><article class="hb p"><div class="hbi"><span class="blob"></span><img src="img/h-cereales-bowl.webp" alt="" loading="lazy" style="animation-delay:-3.30s"></div><h3>Integrales primero</h3><p>Arroz, panes, galletas y cereales en su versión integral: suman fibra en cada comida.</p></article><article class="hb t"><div class="hbi"><span class="blob"></span><img src="img/h-intestino.webp" alt="" loading="lazy" style="animation-delay:-3.85s"></div><h3>Probióticos</h3><p>Yogures o leches fermentadas con bifidobacterias pueden ayudar al ritmo intestinal.</p></article></div>
+</div></section>
+
+<style>
+#hinchazon{position:relative;overflow:hidden;background:radial-gradient(ellipse at 20% 0%,#7a2456,#3a0f28 55%,#1f0816);color:#fff;isolation:isolate}
+#hinchazon h2{color:#fff}#hinchazon .lead{color:#f3dbe6}#hinchazon .em{color:var(--pink)}
+.orb{position:absolute;border-radius:50%;filter:blur(50px);z-index:-1;animation:orb 16s ease-in-out infinite alternate}
+.orb.o1{width:380px;height:380px;background:#0ac7ab;left:-80px;top:30%;opacity:.55}
+.orb.o2{width:320px;height:320px;background:#ff98bb;right:-60px;top:-60px;opacity:.6;animation-duration:20s}
+.orb.o3{width:280px;height:280px;background:#0f5064;left:45%;bottom:-120px;opacity:.9;animation-duration:13s}
+@keyframes orb{0%{transform:translate(0,0) scale(1)}50%{transform:translate(60px,-40px) scale(1.15)}100%{transform:translate(-40px,30px) scale(.95)}}
+.fod{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;perspective:1000px}
+.fd{position:relative;overflow:hidden;padding:24px 22px 22px;min-height:260px;background:linear-gradient(145deg,rgba(255,255,255,.18),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.3);box-shadow:0 20px 50px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.4);-webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transform-style:preserve-3d;transition:transform .25s ease-out,box-shadow .4s,background .4s;cursor:pointer;outline-offset:4px}
+.fd:hover,.fd.on,.fd:focus-visible{background:linear-gradient(145deg,rgba(255,255,255,.26),rgba(255,255,255,.08));box-shadow:0 30px 70px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.45),0 0 40px rgba(10,199,171,.25)}
+.fd h3{color:#fff;font-size:21px;margin:0 0 6px;position:relative}
+.fd .hint{display:block;font-size:13px;color:#ffd1e0;margin-bottom:12px;transition:opacity .4s}
+.fd .rv{filter:blur(7px);opacity:.35;transform:translateY(10px);transition:filter .6s,opacity .6s,transform .6s cubic-bezier(.2,.8,.3,1)}
+.fd:hover .rv,.fd.on .rv,.fd:focus-visible .rv{filter:none;opacity:1;transform:none}
+.fd:hover .hint,.fd.on .hint,.fd:focus-visible .hint{opacity:0}
+.fd p{margin:0 0 8px;font-size:15.5px;color:#fff}
+.fd ul{margin:0;padding-left:18px;font-size:15px;color:#f7eef2}
+.fd li{margin-bottom:4px}
+.fd .tipbox{margin-top:8px;font-size:14px;color:#9fe8dc}
+.shine{position:absolute;inset:-40%;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.55) 50%,transparent 60%);transform:translateX(-80%);pointer-events:none}
+.fd:hover .shine,.fd.on .shine{animation:shine 1.1s ease-out}
+@keyframes shine{to{transform:translateX(80%)}}
+@media(max-width:1000px){.fod{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.fod{grid-template-columns:1fr}.fd{min-height:0}}
+@media (prefers-reduced-motion:reduce){.fd .rv{filter:none;opacity:1;transform:none}.fd .hint{display:none}}
+</style>
+<section id="hinchazon"><span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span><div class="wrap">
+<h2>¿Y si me inflaman?</h2>
+<p class="lead">Algunas fibras fermentan rápido (los FODMAP) y pueden dar gases o distensión. No hace falta dejarlas: se trata de <b class="em">prepararlas mejor</b> y ajustar cantidades.</p>
+<div class="fod">
+<div class="fd" tabindex="0"><span class="shine" aria-hidden="true"></span><h3>Remojo y lavado</h3><span class="hint">Pasá o tocá para revelar</span><div class="rv"><p>Los galactanos de las legumbres son solubles en agua.</p><ul><li>Remojá porotos o garbanzos 12–24 h, cambiando el agua 2 o 3 veces.</li><li>Las legumbres de lata, bien enjuagadas, suelen caer mejor. Descartá siempre el líquido.</li></ul></div></div>
+<div class="fd" tabindex="0"><span class="shine" aria-hidden="true"></span><h3>Cuidá la porción</h3><span class="hint">Pasá o tocá para revelar</span><div class="rv"><p>Muchos alimentos no están prohibidos: depende de cuánto comés.</p><ul><li>Brócoli: las flores en porción chica suelen tolerarse; los tallos concentran más fibra fermentable.</li><li>Sumá un alimento nuevo por vez y observá.</li></ul></div></div>
+<div class="fd" tabindex="0"><span class="shine" aria-hidden="true"></span><h3>Verduras de luz verde</h3><span class="hint">Pasá o tocá para revelar</span><div class="rv"><p>Bajas en FODMAP, rara vez dan gases:</p><ul><li>Zanahoria, espinaca cocida, zucchini (½ taza).</li><li>Pepino, berenjena, tomate y pimiento; sin piel ni semillas si sos muy sensible.</li></ul></div></div>
+<div class="fd" tabindex="0"><span class="shine" aria-hidden="true"></span><h3>Cociná para la cena</h3><span class="hint">Pasá o tocá para revelar</span><div class="rv"><p>La cocción ablanda la fibra y facilita la digestión.</p><ul><li>Vapor, horno o puré en vez de crudo si te cae pesado.</li><li>Evitá frituras: la grasa enlentece la digestión.</li></ul><p class="tipbox">Crudas o cocidas: las dos suman fibra. Si te sientan bien, alterná.</p></div></div>
+</div>
+</div></section>
+
+<style>
+#bristol{background:radial-gradient(circle at 12% 88%,rgba(255,152,187,.55),transparent 28%),radial-gradient(circle at 78% 95%,rgba(10,199,171,.6),transparent 30%),radial-gradient(circle at 50% 70%,rgba(100,27,69,.5),transparent 35%),var(--pet);color:#fff}
+#bristol h2{color:#fff;margin-bottom:6px}
+.bsub{margin:0 0 14px;font-weight:700;font-size:18px;color:var(--tq);letter-spacing:.01em}#bristol .lead{color:#cfe6ea}
+.bt{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+.bt button{background:rgba(255,255,255,.08);border:2px solid transparent;border-radius:0;color:#fff;padding:12px 6px 10px;display:grid;justify-items:center;gap:6px;min-height:120px}
+.bt button[aria-pressed=true]{border-color:var(--sel);background:color-mix(in srgb,var(--sel) 24%,transparent);box-shadow:0 0 0 2px var(--sel),0 0 22px color-mix(in srgb,var(--sel) 55%,transparent)}
+.bk1,.bk2{--sel:#ff98bb}.bk3,.bk4{--sel:#0ac7ab}.bk5,.bk6,.bk7{--sel:#f2b544}
+.bt svg{width:100%;max-width:90px;height:46px}
+.bt em{font-style:normal;font-size:24px;font-family:"Century Gothic",Futura,sans-serif}
+.scale{display:grid;grid-template-columns:2fr 2fr 3fr;margin:10px 0 18px;font-size:13.5px;color:#cfe6ea;text-align:center}
+.scale span{border-top:3px solid;padding-top:4px}
+.bdet{position:relative;overflow:hidden;background:linear-gradient(135deg,rgba(255,255,255,.2),rgba(255,255,255,.05));-webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%);border:1px solid rgba(255,255,255,.35);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 18px 40px rgba(0,0,0,.18);color:#fff;border-radius:0;padding:22px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center}
+.bdet .n{font-family:"Century Gothic",Futura,sans-serif;font-size:64px;line-height:1;color:var(--pink)}
+.bdet h3{color:#fff;margin:0 0 4px}
+.bdet::before{content:"";position:absolute;top:-60%;left:-30%;width:45%;height:220%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.22),transparent);transform:rotate(20deg);animation:bshine 5s ease-in-out infinite;pointer-events:none}
+@keyframes bshine{0%,60%{left:-40%}100%{left:130%}}
+.bdet>*{position:relative}
+.bdet p{margin:0;color:rgba(255,255,255,.9)}
+.tag{display:inline-block;font-size:13.5px;border-radius:0;padding:2px 10px;margin-bottom:6px;color:#fff}
+
+.bt button{position:relative;overflow:visible}
+.bim{position:relative;display:grid;place-items:center;height:66px;width:100%}
+.bt .pp{width:86%;max-width:120px;height:60px;object-fit:contain;filter:drop-shadow(0 8px 6px rgba(0,0,0,.35));transform-origin:50% 100%;transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+.bt button:hover .pp{transform:scale(1.18) rotate(-4deg)}
+.bt button.pop::after{content:"";position:absolute;left:50%;top:40%;width:30px;height:30px;border:3px solid var(--bc);border-radius:50%;transform:translate(-50%,-50%);animation:bring .7s ease-out forwards;pointer-events:none}
+@keyframes bring{to{width:150px;height:150px;opacity:0;border-width:1px}}
+.bt button.pop .bim{animation:bjump .6s cubic-bezier(.3,1.6,.5,1)}
+@keyframes bjump{0%{transform:scale(.7)}50%{transform:scale(1.25) translateY(-10px)}100%{transform:none}}
+.bk1 .pp,.bk1.pp{animation:b1 .8s cubic-bezier(.3,0,.6,1) infinite paused}
+@keyframes b1{0%,100%{translate:0 0}40%{translate:0 -10px}55%{translate:0 0;scale:1.08 .92}}
+.bk2 .pp{animation:b2 .35s ease-in-out infinite paused}
+@keyframes b2{0%,100%{translate:0 0;rotate:0deg}25%{translate:-2px 0;rotate:-2deg}75%{translate:2px 0;rotate:2deg}}
+.bk3 .pp{animation:b3 1.4s ease-in-out infinite paused}
+@keyframes b3{0%,100%{scale:1 1}40%,60%{scale:1.1 .92}}
+.bk4 .pp{animation:b4 1.6s ease-in-out infinite paused}
+@keyframes b4{0%,100%{translate:-3px 0;rotate:-3deg}50%{translate:3px 0;rotate:3deg}}
+.bk5 .pp{animation:b5 .9s ease-in-out infinite paused}
+@keyframes b5{0%,100%{scale:1 1}25%{scale:1.1 .88}50%{scale:.94 1.08}75%{scale:1.04 .96}}
+.bk6 .pp{animation:b6 2s ease-in-out infinite paused}
+@keyframes b6{0%,100%{scale:1 1}50%{scale:1.15 .78}}
+.bk7 .pp{animation:b7 1.2s linear infinite paused}
+@keyframes b7{0%,100%{translate:0 0;scale:1 1}25%{translate:3px 0;scale:1.05 .95}75%{translate:-3px 0;scale:.97 1.03}}
+.bt button:hover .pp,.bt button[aria-pressed=true] .pp,.bdi .pp{animation-play-state:running}
+.spk{position:absolute;width:7px;height:7px;background:#fff6c8;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);opacity:0;pointer-events:none}
+.spk.s1{left:12%;top:4px}.spk.s2{right:10%;top:10px;width:9px;height:9px}.spk.s3{left:48%;top:-4px;width:6px;height:6px}
+.bk3:hover .spk,.bk3[aria-pressed=true] .spk,.bk4:hover .spk,.bk4[aria-pressed=true] .spk{animation:spk 1.4s ease-in-out infinite}
+.bt .spk.s2{animation-delay:.4s!important}.bt .spk.s3{animation-delay:.8s!important}
+.bdi .spk{animation:spk 1.4s ease-in-out infinite;background:#e8b84a;width:10px;height:10px}.bdi .spk.s2{animation-delay:.4s}.bdi .spk.s3{animation-delay:.8s}
+@keyframes spk{0%,100%{opacity:0;transform:scale(.4) rotate(0)}50%{opacity:1;transform:scale(1.2) rotate(45deg)}}
+.bdet{grid-template-columns:auto auto minmax(0,1fr)!important}
+.bdi{position:relative;width:150px;display:grid;place-items:center;animation:bin .6s cubic-bezier(.3,1.6,.5,1)}
+.bdi .pp{width:150px;height:80px;object-fit:contain;filter:drop-shadow(0 10px 8px rgba(0,0,0,.25))}
+@keyframes bin{from{transform:scale(.4) translateY(20px);opacity:0}}
+@media(max-width:600px){.bdet{grid-template-columns:auto minmax(0,1fr)!important}.bdi{grid-column:1/-1;width:100%}.bdet .n{font-size:48px}}
+@media(max-width:700px){.bt{grid-template-columns:repeat(4,minmax(0,1fr))}.scale{display:none}}
+</style>
+<section id="bristol"><div class="wrap">
+<h2>¿Qué dice tu caca sobre tu intestino?</h2>
+<p class="bsub">Escala de Bristol</p>
+<p class="lead">La forma de las heces refleja <b class="em">cuánto tiempo</b> pasaron en el colon. Elegí la que más se parece a la tuya en los últimos días.</p>
+<div class="scale"><span style="border-color:var(--pink)">Constipación</span><span style="border-color:var(--tq)">Normal</span><span style="border-color:#f3c46b">Tendencia a diarrea</span></div>
+<div class="bt" id="bt"></div>
+<div class="bdet" id="bdet" style="margin-top:16px"></div>
+</div></section>
+
+<style>
+#hemo{position:relative;overflow:hidden;background:linear-gradient(160deg,#fde7ef,#f7f2f2 55%,#e1f7f3)}
+#hemo::before{content:"?";position:absolute;right:4%;top:24px;font:700 clamp(170px,26vw,360px)/1 "Century Gothic",sans-serif;color:rgba(255,152,187,.22);pointer-events:none;animation:hq 7s ease-in-out infinite}
+@keyframes hq{0%,100%{transform:rotate(8deg) translateY(0)}50%{transform:rotate(14deg) translateY(-14px)}}
+#hemo .wrap{position:relative}
+#hemo h2{color:#641b45;max-width:24ch}
+#hemo h2 em{font-style:normal;background:linear-gradient(transparent 60%,#ff98bb 60%);padding:0 .1em}
+.hlead{max-width:62ch;color:#4a3a43;margin:0 0 26px}
+.hg{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:14px}.hg li{flex:0 1 calc((100% - 28px)/3)}
+.hg li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:14px;align-items:start;padding:18px;background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.9);backdrop-filter:blur(8px);box-shadow:0 10px 26px -14px rgba(100,27,69,.35);transition:transform .35s cubic-bezier(.3,1.5,.5,1),box-shadow .35s}
+.hg li:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:0 20px 34px -14px rgba(100,27,69,.45)}
+.hg b{display:block;color:#641b45;font-size:17px;margin-bottom:4px}
+.hg li span:not(.hic){font-size:15px;line-height:1.45;color:#4a3a43}
+.hic{position:relative;width:54px;height:54px;display:grid;place-items:center;color:#fff;border-radius:46% 54% 42% 58%/55% 45% 55% 45%;background:linear-gradient(145deg,var(--c1),var(--c2));box-shadow:0 8px 16px -6px var(--c2),inset 0 -4px 8px rgba(0,0,0,.12),inset 0 3px 6px rgba(255,255,255,.35);transition:transform .4s cubic-bezier(.3,1.6,.5,1),border-radius .6s}
+.hic::after{content:"";position:absolute;top:9px;left:11px;width:14px;height:7px;border-radius:50%;background:rgba(255,255,255,.45);transform:rotate(-25deg)}
+.hg li:nth-child(odd) .hic{--c1:#3fe0c7;--c2:#0f8f8a}.hg li:nth-child(even) .hic{--c1:#ffb3cc;--c2:#e2648f}
+.hg li:hover .hic{transform:rotate(-8deg) scale(1.1);border-radius:58% 42% 55% 45%/45% 55% 45% 55%}
+.hic svg{position:relative;z-index:1;width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+.hwarn{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:18px 22px;background:#641b45;color:#fff}
+.hwarn b{color:#ff98bb;font-size:18px}
+.hwarn a{margin-left:auto;color:#641b45;background:#ff98bb;text-decoration:none;font-weight:700;padding:10px 16px;transition:background .25s}
+.hwarn a:hover{background:#fff}
+@media(max-width:900px){.hg li{flex-basis:calc((100% - 14px)/2)}}
+@media(max-width:560px){.hg li{flex-basis:100%}.hg li{padding:14px}.hwarn a{margin-left:0}}
+</style>
+<section id="hemo"><div class="wrap">
+<h2>¿Y las hemorroides, <em>qué onda?</em></h2>
+<p class="hlead">Son venas inflamadas en la zona del ano, y son muy comunes. El estreñimiento y el pujo fuerte son de lo que más las provoca o las empeora, así que todo lo que hacés por tu intestino también las alivia.</p>
+<ul class="hg"><li><span class="hic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15c0-4 3-7 7-7s7 3 7 7"/><path d="M3 15h18"/><path d="M8 8c0-2 1.5-4 4-4"/></svg></span><div><b>Heces blandas</b><span>Es lo que más alivia. Fibra, kiwi, ciruelas y psyllium ayudan a que salgan sin esfuerzo.</span></div></li><li><span class="hic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 8l8 8M16 8l-8 8"/></svg></span><div><b>No pujes</b><span>El pujo fuerte aumenta la presión en la zona y las inflama más.</span></div></li><li><span class="hic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10M7 21h10M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9"/></svg></span><div><b>Poco tiempo en el inodoro</b><span>Nada de celular ni lectura: quedarse sentado mucho rato también presiona.</span></div></li><li><span class="hic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6"/></svg></span><div><b>Andá cuando tengas ganas</b><span>Aguantar endurece las heces y después cuesta más.</span></div></li><li><span class="hic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18h16M7 18v-5h10v5M9 13V9h6v4"/></svg></span><div><b>Pies en alto</b><span>Con el banquito el recto se endereza y evacuás con menos esfuerzo.</span></div></li></ul>
+<p class="hwarn"><b>Ojo:</b> <span>sangrar no siempre es hemorroides. Si ves sangre, que lo evalúe tu médico.</span><a href="#alarma">Ver señales de alarma</a></p>
+</div></section>
+<style>
+#alarma{background:light-dark(#fff,#140b11);border-block:1px solid var(--line)}
+.al{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:40px;align-items:start}
+.alh{position:sticky;top:90px}
+.abot{position:relative;width:170px;margin:0 0 14px -6px}
+.abot img{width:100%;display:block;position:relative;z-index:1;animation:botf 4s ease-in-out infinite;filter:drop-shadow(0 14px 18px rgba(15,80,100,.22))}
+.abot::before{content:"";position:absolute;inset:-10% -14%;background:radial-gradient(closest-side,rgba(255,152,187,.45),transparent);animation:botp 4s ease-in-out infinite}
+.ash{position:absolute;left:18%;right:18%;bottom:-8px;height:12px;background:radial-gradient(closest-side,rgba(15,80,100,.28),transparent);animation:bots 4s ease-in-out infinite}
+@keyframes botf{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-10px) rotate(3deg)}}
+@keyframes bots{0%,100%{transform:scaleX(1);opacity:1}50%{transform:scaleX(.8);opacity:.6}}
+@keyframes botp{0%,100%{transform:scale(1);opacity:.8}50%{transform:scale(1.08);opacity:1}}
+.al h2{font-size:clamp(30px,4vw,42px)}
+.al ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.al li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;align-items:center;padding:16px 18px;background:light-dark(#fbf5f8,#22121c);border:1px solid var(--line);font-size:15.5px;line-height:1.4;transition:transform .25s,box-shadow .25s,border-color .25s}
+.al li:hover{transform:translateY(-3px);border-color:var(--pink);box-shadow:0 12px 26px rgba(100,27,69,.14)}
+.aic{position:relative;width:52px;height:52px;display:grid;place-items:center;color:#fff;border-radius:46% 54% 42% 58%/55% 45% 55% 45%;background:linear-gradient(145deg,var(--c1),var(--c2));box-shadow:0 8px 16px -6px var(--c2),inset 0 -4px 8px rgba(0,0,0,.12),inset 0 3px 6px rgba(255,255,255,.35);transition:transform .4s cubic-bezier(.3,1.6,.5,1),border-radius .6s}
+.aic::after{content:"";position:absolute;top:9px;left:11px;width:14px;height:7px;border-radius:50%;background:rgba(255,255,255,.45);transform:rotate(-25deg)}
+.al li:nth-child(odd) .aic{--c1:#ffb3cc;--c2:#e2648f}.al li:nth-child(even) .aic{--c1:#3fe0c7;--c2:#0f8f8a}
+.al li:hover .aic{transform:rotate(-8deg) scale(1.12);border-radius:58% 42% 55% 45%/45% 55% 45% 55%}
+.aic svg{position:relative;z-index:1;width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:2.1;filter:drop-shadow(0 1px 1px rgba(0,0,0,.18));stroke-linecap:round;stroke-linejoin:round}
+.acta{grid-column:1/-1;margin-top:6px;padding:18px 20px;background:var(--plum);color:#fff;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:16px}
+.acta b{font-size:18px}
+@media(max-width:900px){.al{grid-template-columns:1fr;gap:20px}.alh{position:static}.abot{width:130px}}
+@media(prefers-reduced-motion:reduce){.abot img,.abot::before,.ash{animation:none}}
+@media(max-width:560px){.al ul{grid-template-columns:1fr}.al li{padding:12px 14px;grid-template-columns:40px minmax(0,1fr)}.aic{width:40px;height:40px}.aic svg{width:22px;height:22px}}
+</style>
+<section id="alarma"><div class="wrap al">
+<div class="alh"><div class="abot" aria-hidden="true"><img src="img/botiquin.webp" alt=""><span class="ash"></span></div><h2>Señales para consultar al médico</h2><p class="lead" style="margin:0">Esta guía es para la constipación funcional. Si aparece alguna de estas situaciones, consultá con tu médico antes de seguir con cambios por tu cuenta.</p></div>
+<div><ul><li><span class="aic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 4 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 3-7 6-11z"/></svg></span><span>Sangre en la materia fecal o heces negras.</span></li><li><span class="aic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 10a4 4 0 0 1 8 0"/><path d="M12 10l2-2"/></svg></span><span>Pérdida de peso sin buscarlo.</span></li><li><span class="aic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0z"/><path d="M12 9v7"/></svg></span><span>Dolor abdominal intenso, fiebre o vómitos.</span></li><li><span class="aic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span>No poder eliminar gases ni evacuar por varios días.</span></li><li><span class="aic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span>Un cambio reciente y persistente del hábito, sobre todo después de los 50 años.</span></li><li><span class="aic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="9" r="2.5"/><path d="M3 20c0-3 2.5-5.5 5-5.5s5 2.5 5 5.5M13.5 20c0-2.5 1.2-4.5 2.5-4.5s3.5 2 3.5 4.5"/></svg></span><span>Anemia o antecedentes familiares de cáncer de colon.</span></li></ul>
+<p class="acta"><b>Ante cualquiera de estas señales,</b> pedí un turno con tu médico. No esperes a que se pase solo.</p></div>
+</div></section>
+
+
+
+<style>
+#contacto{background:var(--plum);color:#fff}
+.ct{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:40px;align-items:end}
+.ct img{width:100%;max-width:340px;display:block;justify-self:center;filter:drop-shadow(0 18px 24px rgba(0,0,0,.25));margin-bottom:-72px}
+@media(max-width:760px){.ct{grid-template-columns:1fr;gap:24px}.ct img{order:2;max-width:250px;margin:0 auto -72px}}
+#contacto h2{color:#fff}
+#contacto p{color:#f3dbe6;max-width:56ch;margin:0 0 22px}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--tq);color:#0b2a30;text-decoration:none;border-radius:0;padding:14px 26px;font-size:18px}
+.links{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px 26px;font-size:15px}
+.links a{color:#fff}
+footer{background:#f7f2f2;color:#6a4a5c;border-top:1px solid #e8dbe1;text-align:center;font-size:13.5px;padding:34px 18px 22px}
+.fbtn{display:inline-block;background:#641b45;color:#fff;text-decoration:none;font-weight:700;font-size:17px;padding:14px 28px;margin-bottom:22px}
+.fbtn:hover{background:#0f5064}
+</style>
+<section id="contacto"><div class="wrap ct">
+<img src="img/foto.webp" alt="Lic. Estefanía Suárez">
+<div>
+<h2>¿Querés un plan<br>a tu medida? <span class="script hab" style="white-space:nowrap;display:inline-block;color:var(--pink);line-height:.8;font-weight:400;margin-left:.12em;transform:rotate(-4deg)">hablemos</span></h2>
+<p>Cada intestino es <b class="em">distinto</b>. Si querés ajustar esta guía a tus horarios, tus gustos o a una hinchazón que no cede, sacá tu turno y lo armamos juntas/os.</p>
+<a class="cta" href="https://www.esuareznutricion.com" target="_blank" rel="noopener">Sacá tu turno en mi web</a>
+<div class="links">
+<a href="https://www.instagram.com/esuarez.nutricion" target="_blank" rel="noopener">Instagram @esuarez.nutricion</a>
+<span>lic.estefaniasuarez@gmail.com</span>
+</div>
+</div>
+</div></section>
+
+<style>
+#dm{position:fixed;inset:0;z-index:50;background:rgba(43,20,34,.62);display:grid;place-items:center;padding:16px}
+#dm[hidden]{display:none}
+.dmb{background:var(--bg);width:min(1100px,100%);max-height:calc(100svh - 32px);overflow:auto;padding:26px 24px 22px;position:relative}
+#dm.in .dmb{animation:dmIn .35s cubic-bezier(.2,.8,.3,1)}
+@keyframes dmIn{from{transform:translateY(18px);opacity:0}}
+.dmh{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 18px;margin-bottom:16px;padding-right:44px}
+.dmh h3{font-size:clamp(24px,3.4vw,32px);margin:0}
+.dmt{font-weight:700;color:var(--pettx);font-size:18px}.dmt b{font-size:32px;color:var(--plumtx)}
+.dmg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.dmc{background:var(--card);border:1px solid var(--line);padding:14px}
+.dmc h4{margin:0 0 10px;font-size:17px;color:var(--plumtx);display:flex;justify-content:space-between;border-bottom:2px solid var(--tq);padding-bottom:6px}
+.dmc h4 span{color:var(--pettx);font-size:15px}
+.dmi{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:10px;align-items:center;padding:6px 0}
+.dmi img{width:48px;height:48px;object-fit:contain;filter:drop-shadow(0 5px 4px rgba(60,30,20,.25))}
+.dmi b{display:block;font-size:14.5px;line-height:1.25}.dmi small{color:var(--soft);font-size:13px}
+.dmi em{font-style:normal;font-weight:700;color:var(--pettx);font-size:14px;white-space:nowrap}
+.dma{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.dmx{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;background:none;font-size:28px;color:var(--plumtx);cursor:pointer}
+@media(max-width:900px){.dmg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.dmg{grid-template-columns:1fr}}
+</style>
+<div id="dm" hidden role="dialog" aria-modal="true" aria-labelledby="dmTitle">
+<div class="dmb">
+<button class="dmx" id="dmX" aria-label="Cerrar">×</button>
+<div class="dmh"><h3 id="dmTitle">Tu día modelo</h3><span class="dmt"><b id="dmTot">0</b> g de fibra</span></div>
+<div class="dmg" id="dmGrid"></div>
+<p class="note">Combinación al azar entre 25 y 30 g. Acompañala con tus 8 vasos de agua.</p>
+<div class="dma"><button class="btn" id="dmNew">Otra opción</button><button class="btn ghost" id="dmUse">Cargar en mi calculadora</button></div>
+</div>
+</div>
+<footer><a class="fbtn" href="https://www.esuareznutricion.com" target="_blank" rel="noopener">Visitá mi web</a><img src="img/iso.png" alt="" style="height:48px;display:block;margin:0 auto 10px">Lic. Estefanía Suárez · Licenciada en Nutrición · MP 775 · Luján de Cuyo, Mendoza. Material educativo: no reemplaza la consulta individual.</footer>
+
+<script>
+{
+// portada: gotas que siguen al cursor
+const cov=document.getElementById('portada'),dB=document.getElementById('dBack'),dF=document.getElementById('dFront');
+const calm=matchMedia('(prefers-reduced-motion: reduce)');
+let drops=[],ptr=null,last=0,raf=0;
+function makeDrops(){drops.forEach(o=>o.el.remove());drops=[];const w=cov.clientWidth,h=cov.clientHeight,n=w<600?24:34;
+ for(let i=0;i<n;i++){const front=i%3===0,big=i%5===0,d=big?(w<600?44:60)+Math.random()*(w<600?20:34):front?18+Math.random()*30:6+Math.random()*22,el=document.createElement('div');el.className='drop';el.style.setProperty('--d',d.toFixed(1)+'px');(front?dF:dB).appendChild(el);
+  const hx=Math.random()*w,hy=Math.random()*h,a=Math.random()*6.28,r=18+Math.random()*(w<600?70:110);
+  const o={el,d,hx,hy,x:hx,y:hy,vx:0,vy:0,f:(i*7%10)<6,am:40+Math.random()*50,ph:Math.random()*6.28,sp:.4+Math.random()*.6,ox:Math.cos(a)*r,oy:Math.sin(a)*r};drops.push(o);put(o)}}
+const put=o=>{o.el.style.transform=`translate(${o.x.toFixed(1)}px,${o.y.toFixed(1)}px)`};
+function step(t){const dt=Math.min(40,t-(last||t))/16.7;last=t;const VMAX=1.9;
+ for(const o of drops){o.ph+=.018*o.sp*dt;const go=ptr&&o.f;
+  const tx=go?ptr.x+o.ox*(.8+.2*Math.sin(o.ph*2)):o.hx+Math.cos(o.ph)*o.am,ty=go?ptr.y+o.oy*(.8+.2*Math.cos(o.ph*2)):o.hy+Math.sin(o.ph*1.3)*o.am*.8;
+  o.vx+=(tx-o.x)*.004*dt;o.vy+=(ty-o.y)*.004*dt;o.vx*=Math.pow(.93,dt);o.vy*=Math.pow(.93,dt);
+  const sp=Math.hypot(o.vx,o.vy),cap=VMAX*(.8+.4*o.sp);if(sp>cap){o.vx*=cap/sp;o.vy*=cap/sp}
+  o.x+=o.vx*dt;o.y+=o.vy*dt;put(o)}
+ raf=requestAnimationFrame(step)}
+const at=e=>{const r=cov.getBoundingClientRect();ptr={x:e.clientX-r.left,y:e.clientY-r.top}};
+cov.addEventListener('pointermove',at);cov.addEventListener('pointerdown',at);
+cov.addEventListener('pointerleave',()=>ptr=null);cov.addEventListener('pointerup',e=>{if(e.pointerType!=='mouse')setTimeout(()=>ptr=null,900)});
+function startCover(){cancelAnimationFrame(raf);last=0;makeDrops();if(!calm.matches)raf=requestAnimationFrame(step)}
+calm.addEventListener?.('change',startCover);
+let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(startCover,250)});
+startCover();
+// kiwi que rueda hacia el puntero
+{const kb=document.getElementById('kbg'),cv=document.getElementById('portada'),img=kb.querySelector('img'),calm=matchMedia('(prefers-reduced-motion: reduce)');
+ let tx=0,ty=0,x=0,y=0,rot=0,raf=0;
+ const loop=()=>{const dx=(tx-x)*.045,dy=(ty-y)*.045,cap=9,m=Math.hypot(dx,dy),k=m>cap?cap/m:1;const vx=dx*k,vy=dy*k;x+=vx;y+=vy;
+  const r=kb.offsetWidth/2||300;rot+=(vx/r)*180/Math.PI;
+  kb.style.transform=`translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,0)`;img.style.rotate=rot.toFixed(2)+'deg';
+  if(Math.abs(tx-x)>.5||Math.abs(ty-y)>.5)raf=requestAnimationFrame(loop);else raf=0};
+ const go=()=>{if(calm.matches)return;if(!raf)raf=requestAnimationFrame(loop)};
+ cv.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect(),w=r.width,h=r.height;
+  tx=Math.max(-w*.42,Math.min(w*.42,e.clientX-r.left-w/2));ty=Math.max(-h*.3,Math.min(h*.3,(e.clientY-r.top)-h*.47))*.5;go()});
+ cv.addEventListener('pointerleave',()=>{tx=0;ty=0;go()});}
+// cristal: inclinación 3D y toque en celular
+{document.querySelectorAll('.fd').forEach(c=>{
+ c.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.setProperty('--ry',(x*12).toFixed(2)+'deg');c.style.setProperty('--rx',(-y*12).toFixed(2)+'deg')});
+ c.addEventListener('pointerleave',()=>{c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')});
+ c.addEventListener('click',e=>{if(e.pointerType==='mouse')return;c.classList.toggle('on')});});}
+// efectos de los tres recuadros: el recuadro se deforma
+{const calm=matchMedia('(prefers-reduced-motion: reduce)');
+ const poly=pts=>'polygon('+pts.map(([x,y])=>`${x}% ${y}`).join(',')+')';
+ // fibra: borde superior en puntas de espiga
+ const spikes=(h,j)=>{const p=[],n=14;for(let i=0;i<=n*2;i++){const x=i/(n*2)*100,peak=i%2===1;p.push([x.toFixed(2),peak?`${(16-h*(.7+.3*Math.sin(i*1.7+j))).toFixed(1)}px`:'16px'])}return [...p,[100,'100%'],[0,'100%']]};
+ const flatF=spikes(0,0);
+ // agua: bordes de arriba y abajo en ola
+ const wave=(a,ph)=>{const top=[],bot=[],n=24;for(let i=0;i<=n;i++){const x=i/n*100,y=Math.sin(i/n*Math.PI*4+ph)*a;top.push([x.toFixed(2),`${(10+y).toFixed(1)}px`]);bot.push([(100-x).toFixed(2),`calc(100% - ${(10-Math.sin((1-i/n)*Math.PI*3+ph*1.3)*a*.7).toFixed(1)}px)`])}return [...top,...bot]};
+ const K={
+  fib:{el:'.fib .bgx',flat:poly(flatF),frames:[0,1,2,3].map(j=>poly(spikes(16,j*1.6))),dur:2600},
+  agu:{el:'.agu .bgx',flat:poly(wave(0,0)),frames:[0,1,2,3,4].map(j=>poly(wave(7,j/4*Math.PI*2))),dur:2200}};
+ const run={};
+ function on(key){const k=K[key],el=document.querySelector(k.el);if(!el)return;off(key,true);
+  if(calm.matches){el.style.clipPath=k.frames[0];return}
+  const a1=el.animate([{clipPath:k.flat},{clipPath:k.frames[0]}],{duration:450,easing:'cubic-bezier(.2,.8,.3,1)',fill:'forwards'});
+  a1.onfinish=()=>{if(run[key]!==a1)return;const fr=key==='agu'?k.frames:[...k.frames,k.frames[0]];run[key]=el.animate(fr.map(c=>({clipPath:c})),{duration:k.dur,iterations:Infinity,easing:key==='agu'?'linear':'ease-in-out'})};run[key]=a1}
+ function off(key,quick){const k=K[key],el=document.querySelector(k.el);if(!el)return;if(run[key]){run[key].cancel();run[key]=null}
+  el.getAnimations().forEach(a=>a.cancel());el.style.clipPath='';if(!quick&&!calm.matches)el.animate([{clipPath:k.frames[0]},{clipPath:k.flat}],{duration:400,easing:'ease-out'})}
+ // movimiento: el recuadro se estira e inclina como al arrancar a correr
+ const mv=document.querySelector('.tri .mov');let ma=null;
+ const mOn=()=>{if(ma)ma.cancel();if(calm.matches){mv.style.transform='skewX(-8deg)';return}
+  ma=mv.animate([{transform:'none'},{transform:'skewX(-12deg) scaleX(1.05) translateX(6px)',offset:.25},{transform:'skewX(4deg) scaleY(1.04) translateX(-3px)',offset:.5},{transform:'skewX(-8deg) scaleX(1.03) scaleY(.97) translateX(4px)',offset:.75},{transform:'none'}],{duration:900,iterations:Infinity,easing:'ease-in-out'})};
+ const mOff=()=>{if(ma){ma.cancel();ma=null}mv.style.transform=''};
+ const map={fib:[()=>on('fib'),()=>off('fib')],agu:[()=>on('agu'),()=>off('agu')],mov:[mOn,mOff]};
+ document.querySelectorAll('.tri .fx').forEach(c=>{const key=['fib','agu','mov'].find(k=>c.classList.contains(k)),[a,b]=map[key];
+  c.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')a()});c.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')b()});
+  c.addEventListener('focus',a);c.addEventListener('blur',b);
+  c.addEventListener('click',e=>{if(e.pointerType==='mouse')return;const was=c.classList.toggle('on');document.querySelectorAll('.tri .fx').forEach(x=>{if(x!==c&&x.classList.contains('on')){x.classList.remove('on');const k2=['fib','agu','mov'].find(k=>x.classList.contains(k));map[k2][1]()}});was?a():b()})});}
+
+
+const F=[
+{c:'Frutas',n:'Manzana con piel',p:'1 mediana',g:3,i:'manzana'},
+{c:'Frutas',n:'Pera con piel',p:'1 mediana',g:4,i:'pera'},
+{c:'Frutas',n:'Naranja',p:'1 mediana, en gajos',g:3,i:'naranja'},
+{c:'Frutas',n:'Kiwi',p:'1 grande',g:3,i:'kiwi'},
+{c:'Frutas',n:'Ciruelas pasas',p:'5 unidades',g:3,i:'ciruelas'},
+{c:'Frutas',n:'Banana',p:'1 mediana',g:2.5,i:'banana'},
+{c:'Frutas',n:'Mandarina',p:'1 grande',g:2,i:'mandarina'},
+{c:'Frutas',n:'Frutillas',p:'1 taza',g:3,i:'frutillas'},
+{c:'Frutas',n:'Arándanos',p:'1 taza',g:3.5,i:'arandanos'},
+{c:'Frutas',n:'Frutos rojos mixtos',p:'½ taza',g:3,i:'frutos-rojos'},
+{c:'Frutas',n:'Cerezas',p:'1 taza',g:3,i:'cerezas'},
+{c:'Frutas',n:'Ananá',p:'1 taza en cubos',g:2.5,i:'anana'},
+{c:'Cereales',n:'Pan integral',p:'2 rebanadas (50 g)',g:3,i:'pan-integral'},
+{c:'Cereales',n:'Crackers de salvado',p:'6 unidades',g:3,i:'crackers'},
+{c:'Cereales',n:'Granola',p:'½ taza (40 g)',g:3,i:'granola'},
+{c:'Cereales',n:'Galletas de arroz integral',p:'4 unidades',g:3,i:'galletas-arroz'},
+{c:'Cereales',n:'Arroz integral cocido',p:'1 taza',g:3,i:'arroz-integral'},
+{c:'Cereales',n:'Avena arrollada',p:'4 cdas (40 g)',g:4,i:'avena'},
+{c:'Verduras',n:'Choclo cocido',p:'½ choclo · ¼ plato',g:3,i:'choclo'},
+{c:'Verduras',n:'Zanahoria cruda',p:'¼ plato',g:3,i:'zanahoria'},
+{c:'Verduras',n:'Cebolla cruda',p:'¼ plato',g:3,i:'cebolla'},
+{c:'Verduras',n:'Brócoli cocido',p:'¼ plato',g:3,i:'brocoli'},
+{c:'Verduras',n:'Zapallo cocido',p:'¼ plato',g:3,i:'zapallo'},
+{c:'Verduras',n:'Espinaca cocida',p:'¼ plato',g:2.5,i:'espinaca'},
+{c:'Verduras',n:'Berenjena cocida',p:'¼ plato',g:2.5,i:'berenjena'},
+{c:'Legumbres',n:'Lentejas cocidas',p:'½ taza',g:8,i:'lentejas'},
+{c:'Legumbres',n:'Garbanzos cocidos',p:'½ taza',g:6,i:'garbanzos'},
+{c:'Legumbres',n:'Porotos cocidos',p:'½ taza',g:7,i:'porotos'},
+{c:'Semillas y extras',n:'Psyllium',p:'1 cdita (5 g) + ½ litro de agua',g:4,i:'psyllium'},
+{c:'Semillas y extras',n:'Chía hidratada',p:'1 cda sopera',g:4,i:'chia'},
+{c:'Semillas y extras',n:'Lino molido',p:'2 cdas soperas',g:4,i:'lino'},
+{c:'Semillas y extras',n:'Salvado de trigo',p:'1 cda sopera',g:2.5,i:'salvado-trigo'},
+{c:'Semillas y extras',n:'Salvado de avena',p:'2 cdas soperas',g:3,i:'salvado-avena'},
+{c:'Semillas y extras',n:'Almendras o nueces',p:'1 puñado (30 g)',g:3,i:'frutos-secos'}];
+const cats=[...new Set(F.map(f=>f.c))];
+const REC={'Frutas':'se recomienda entre 2 a 3 por día','Cereales':'se recomiendan 2 a 4 porciones, integrales','Verduras':'se recomienda ½ plato en almuerzo y cena','Legumbres':'se recomiendan 2 a 3 veces por semana','Semillas y extras':'se recomiendan 1 a 2 cdas por día'};
+let st={q:{},w:0,cat:cats[0]},popW=0;
+try{const s=JSON.parse(localStorage.getItem('fibra-v1'));if(s)st={...st,...s}}catch(e){}
+const $=i=>document.getElementById(i);
+const save=()=>{try{localStorage.setItem('fibra-v1',JSON.stringify(st))}catch(e){}};
+const fmt=x=>String(Math.round(x*10)/10).replace('.',',');
+function draw(){
+$('tabs').innerHTML=cats.map(c=>`<button aria-pressed="${c===st.cat}" data-c="${c}">${c} <small class="rec">${REC[c]}</small></button>`).join('');
+$('mfoods').innerHTML=cats.map(c=>{const it=F.map((f,i)=>[f,i]).filter(([f])=>f.c===c);const sub=it.reduce((a,[f,i])=>a+f.g*(st.q[i]||0),0);
+ return `<div class="mcat"><h5><span class="mh">${c} <small class="rec">${REC[c]}</small></span><span>${sub?fmt(sub)+' g':''}</span></h5><div class="mrow">${it.map(([f,i])=>`<div class="mt${st.q[i]?' on':''}" role="button" tabindex="0" data-i="${i}" aria-label="Sumar ${f.n}">${f.i?`<img src="img/${f.i}.webp" alt="" loading="lazy">`:''}<b>${f.n}</b><small>${fmt(f.g)} g</small><span class="pl" aria-hidden="true">+</span><span class="ct">${st.q[i]||0}</span><button class="mn" data-i="${i}" data-d="-1" aria-label="Quitar ${f.n}">−</button></div>`).join('')}</div></div>`}).join('');
+$('foods').innerHTML=F.map((f,i)=>f.c!==st.cat?'':`<div class="food${st.q[i]?' on':''}">${f.i?`<img class="ph" src="img/${f.i}.webp" alt="" loading="lazy" style="animation-delay:-${(i%7)*.47}s">`:'<span class="ph no"></span>'}<div><b>${f.n}</b><small>${f.p} · ${fmt(f.g)} g</small></div><div class="ctr"><button class="m" data-i="${i}" data-d="-1" aria-label="Quitar ${f.n}">−</button><span>${st.q[i]||0}</span><button data-i="${i}" data-d="1" aria-label="Sumar ${f.n}">+</button></div></div>`).join('');
+const t=F.reduce((a,f,i)=>a+f.g*(st.q[i]||0),0);
+$('tot').textContent=fmt(t);$('mtot').textContent=fmt(t);$('mfill').style.width=Math.min(100,t/30*100)+'%';$('fill').style.width=Math.min(100,t/30*100)+'%';
+$('msg').textContent=t===0?'Empezá sumando lo que ya comiste hoy.':t<15?'Buen comienzo. Si venías comiendo poca fibra, sumá una porción más por día.':t<25?'¡Vas muy bien! Te faltan '+fmt(25-t)+' g para la meta.':t<=35?'¡Meta cumplida! Acompañala con tus vasos de agua.':'Mucha fibra de golpe puede dar gases: repartila y tomá más agua.';$('mmsg').textContent=$('msg').textContent;
+$('glasses').innerHTML=Array.from({length:8},(_,i)=>`<button data-w="${i+1}" class="${i<st.w?'on':''}${i+1===popW?' pop':''}" aria-label="${i+1} vasos" aria-pressed="${i<st.w}"><img src="img/vaso.webp" alt="" draggable="false"></button>`).join('');
+$('glasses').classList.toggle('full',st.w===8&&popW===8);popW=0;
+const TIP=['Empezá con un vaso al levantarte: ayuda a despertar al intestino.','Dejá una botella a la vista en tu escritorio o en la mesa.','Tomá un vaso antes de cada comida.','Las infusiones también suman: té, mate cocido o tisanas.','Saborizá el agua con rodajas de limón, naranja, pepino o menta.','Poné una alarma en el celular cada 2 horas.','Sumá frutas con mucha agua en la merienda: sandía, naranja o melón.','¡Último vaso! Llevá una botella cuando salgas.'];
+const falta=8-st.w;$('wmsg').innerHTML=st.w===8?'<b>¡Listo!</b> Tu intestino lo agradece.':`<b>Te faltan ${falta} ${falta===1?'vaso':'vasos'}.</b> ${TIP[st.w]}`;
+$('gn').textContent=st.w;$('lvl').style.height=(6+st.w/8*88)+'%';$('mgn').textContent=st.w;
+window.claude?.hot?.snapshot?.(()=>st);
+}
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b){st.cat=b.dataset.c;draw();save()}};
+{const mf=$('mfoods');const keepX=()=>[...mf.querySelectorAll('.mrow')].map(r=>r.scrollLeft);const restoreX=xs=>mf.querySelectorAll('.mrow').forEach((r,j)=>r.scrollLeft=xs[j]||0);
+ const act=e=>{const mn=e.target.closest('.mn'),t=e.target.closest('.mt');if(!t)return;const i=t.dataset.i,d=mn?-1:1;const xs=keepX();st.q[i]=Math.max(0,(st.q[i]||0)+d);draw();save();restoreX(xs);if(d>0){const n=mf.querySelector(`.mt[data-i="${i}"]`);n&&n.classList.add('bump')}};
+ mf.addEventListener('click',act);mf.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('mt')){e.preventDefault();act(e)}});}
+$('foods').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=b.dataset.i;st.q[i]=Math.max(0,(st.q[i]||0)+ +b.dataset.d);draw();save()};
+$('glasses').onclick=e=>{const b=e.target.closest('button');if(b){const w=+b.dataset.w;st.w=st.w===w?w-1:w;popW=st.w===w?w:0;draw();save()}};
+$('rs').onclick=()=>{st.q={};st.w=0;draw();save()};
+// día modelo aleatorio (25–30 g)
+const byN=n=>F.findIndex(f=>f.n===n);
+const P={des:['Pan integral','Avena arrollada','Granola','Galletas de arroz integral','Crackers de salvado'],fru:['Manzana con piel','Pera con piel','Naranja','Kiwi','Banana','Mandarina','Frutillas','Arándanos','Frutos rojos mixtos','Cerezas','Ananá','Ciruelas pasas'],ext:['Chía hidratada','Lino molido','Salvado de avena','Salvado de trigo','Psyllium'],ver:['Zanahoria cruda','Cebolla cruda','Brócoli cocido','Zapallo cocido','Espinaca cocida','Berenjena cocida','Choclo cocido'],leg:['Lentejas cocidas','Garbanzos cocidos','Porotos cocidos','Arroz integral cocido'],snk:['Almendras o nueces','Galletas de arroz integral','Crackers de salvado','Pan integral']};
+const pick=a=>a[Math.random()*a.length|0];
+function genDay(){for(let t=0;t<800;t++){const used=new Set(),take=a=>{let n,k=0;do{n=pick(a)}while(used.has(n)&&++k<20);used.add(n);return n};
+  const d=[['Desayuno',[take(P.des),take(P.fru)].concat(Math.random()<.6?[take(P.ext)]:[])],
+   ['Almuerzo',[take(P.ver),take(P.ver)].concat(Math.random()<.55?[take(P.leg)]:[])],
+   ['Merienda',[take(P.fru),take(P.snk)]],
+   ['Cena',[take(P.ver),take(P.ver),take(P.fru)]]];
+  const tot=d.reduce((s,[,it])=>s+it.reduce((a,n)=>a+F[byN(n)].g,0),0);
+  if(tot>=25&&tot<=30)return {d,tot}}return null}
+let day=null;
+function showDay(){day=genDay();if(!day)return;const dm=$('dm');
+ $('dmGrid').innerHTML=day.d.map(([m,it])=>`<div class="dmc"><h4>${m} <span>${fmt(it.reduce((a,n)=>a+F[byN(n)].g,0))} g</span></h4>${it.map(n=>{const f=F[byN(n)];return `<div class="dmi">${f.i?`<img src="img/${f.i}.webp" alt="">`:'<span></span>'}<div><b>${f.n}</b><small>${f.p}</small></div><em>${fmt(f.g)} g</em></div>`}).join('')}</div>`).join('');
+ $('dmTot').textContent=fmt(day.tot);dm.hidden=false;dm.classList.remove('in');void dm.offsetWidth;dm.classList.add('in');document.body.style.overflow='hidden'}
+const closeDay=()=>{$('dm').hidden=true;document.body.style.overflow=''};
+$('ej').onclick=showDay;$('ej2').onclick=showDay;$('dmNew').onclick=showDay;$('dmX').onclick=closeDay;
+$('dm').addEventListener('click',e=>{if(e.target.id==='dm')closeDay()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('dm').hidden)closeDay()});
+$('dmUse').onclick=()=>{if(!day)return;st.q={};day.d.forEach(([,it])=>it.forEach(n=>{const k=byN(n);st.q[k]=(st.q[k]||0)+1}));draw();save();closeDay();document.getElementById('calculadora').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
+
+// día modelo
+
+
+// solubles
+$('sol').innerHTML=[
+['psyllium','Psyllium','4','1 cdita','Retiene agua como una esponja y da volumen con menos gases que otras fibras. Es el suplemento con más respaldo científico.','Mezclá 1 cdita (5 g) en medio litro de agua y tomalo enseguida. Separalo 2 h de tus medicamentos.'],
+['chia','Chía','4','1 cda','Absorbe muchas veces su peso en agua y forma un gel suave.','Hidratala al menos 15 min en agua, yogur o bebida vegetal antes de comerla.'],
+['salvado-avena','Salvado de avena','3','2 cdas','Rico en betaglucanos, con efecto prebiótico y regulador.','Sumalo a yogur, licuados, panqueques o masas.'],
+['kiwi','Kiwi','4','2 unidades','En estudios clínicos, 2 kiwis por día mejoraron la frecuencia tanto como el psyllium o las ciruelas, y con buena tolerancia.','Con piel bien lavada sumás todavía más fibra.'],
+['ciruelas','Ciruelas pasas','3','5 unidades','Suman sorbitol, un azúcar natural que atrae agua al intestino.','La dosis estudiada ronda 5 a 10 por día. Hidratadas en agua son ideales de colación.'],
+['lino','Lino','4','2 cdas','Sus mucílagos lubrican el intestino.','Siempre molido (si no, pasa entero). Molelo en el momento o guardalo en la heladera.']
+].map(([im,n,g,p,a,h],k)=>`<article class="sc" tabindex="0" role="button" aria-expanded="false"><div class="scf"><img src="img/${im}.webp" alt="" style="animation-delay:-${k*.6}s"><h3>${n}</h3><div class="g">${g} g <small>en ${p}</small></div><span class="sch">Tocá para descubrir</span></div><div class="gel"><img src="img/${im}.webp" alt=""><h3>${n}</h3><p>${a}</p><p class="how">${h}</p><span class="sch">Tocá para cerrar</span></div></article>`).join('');
+$('isol').innerHTML=[
+['salvado-trigo','Salvado de trigo','2,5 g','por cda','El más potente para acelerar el tránsito: suma volumen y estimula el movimiento del intestino.','Sumá 1 cda a yogur, sopas o masas. Empezá de a poco y acompañá con agua.'],
+['pan-integral','Cereales integrales','3 g','2 rebanadas de pan','Los cereales integrales, como la harina integral, el arroz integral, la avena y el choclo, conservan su cáscara, que es donde está la fibra.','Elegí la versión integral de panes, galletas, arroz y cereales.'],
+['manzana','Frutas con cáscara','3 g','1 manzana con piel','La mayor parte de la fibra insoluble de la fruta está en su piel.','Comé manzana, pera o kiwi con cáscara bien lavada, si la tolerás.'],
+['brocoli','Hojas verdes y crucíferas','3 g','¼ plato de brócoli','Acelga, espinaca, brócoli y coliflor aportan fibra en sus hojas y tallos.','Si los tallos te inflan, empezá por las flores y en porciones chicas.'],
+['zapallo','Papa y zapallo con piel','3 g','¼ plato','La cáscara suma fibra que de otra forma se pierde al pelar.','Hornealos con la piel bien lavada.'],
+['frutos-secos','Frutos secos y semillas','3 g','1 puñado (30 g)','Su cubierta es insoluble y su interior aporta fibra soluble: suman los dos tipos.','Almendras, nueces, girasol o sésamo: un puñado por día.']
+].map(([im,n,g,p,a,h],k)=>`<article class="sc" tabindex="0" role="button" aria-expanded="false"><div class="scf"><img src="img/${im}.webp" alt="" style="animation-delay:-${k*.6}s"><h3>${n}</h3><div class="g">${g} <small>${p}</small></div><span class="sch">Tocá para descubrir</span></div><div class="gel"><img src="img/${im}.webp" alt=""><h3>${n}</h3><p>${a}</p><p class="how">${h}</p><span class="sch">Tocá para cerrar</span></div></article>`).join('');
+$('isol').addEventListener('click',e=>{const c=e.target.closest('.sc');if(!c)return;const o=c.classList.toggle('open');c.setAttribute('aria-expanded',o)});
+$('isol').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('sc')){e.preventDefault();e.target.click()}});
+$('sol').addEventListener('click',e=>{const c=e.target.closest('.sc');if(!c)return;const o=c.classList.toggle('open');c.setAttribute('aria-expanded',o)});
+$('sol').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('sc')){e.preventDefault();e.target.click()}});
+
+// bristol
+const B=[
+['Trozos duros separados','Como nueces o bolitas; cuesta expulsarlos.','Constipación','#ff98bb'],
+['Salchicha grumosa','Forma alargada pero hecha de grumos duros.','Constipación leve','#ff98bb'],
+['Salchicha con grietas','Alargada, con grietas en la superficie.','Normal','#0ac7ab'],
+['Salchicha lisa y blanda','Como una serpiente suave. Es el tipo ideal.','Ideal','#0ac7ab'],
+['Trozos blandos','Pedazos blandos con bordes definidos, salen con facilidad.','Le falta fibra','#f3c46b'],
+['Pastosa','Trozos blandos de bordes irregulares.','Diarrea leve','#f3c46b'],
+['Líquida','Acuosa, sin partes sólidas.','Diarrea','#f3c46b']];
+const shp=[
+'<g fill="#c98a6a"><circle cx="15" cy="23" r="7"/><circle cx="33" cy="20" r="8"/><circle cx="52" cy="25" r="7"/><circle cx="70" cy="21" r="7"/></g>',
+'<g fill="#c98a6a"><circle cx="14" cy="23" r="9"/><circle cx="28" cy="21" r="10"/><circle cx="44" cy="23" r="10"/><circle cx="60" cy="21" r="10"/><circle cx="75" cy="23" r="9"/></g>',
+'<rect x="5" y="13" width="80" height="20" rx="10" fill="#c98a6a"/><path d="M25 14l3 7M45 14l-2 7M62 32l3-6M33 32l2-6" stroke="#7a4a36" stroke-width="2"/>',
+'<path d="M8 28c12-14 28 4 40-6s26-8 34 2" stroke="#c98a6a" stroke-width="15" fill="none" stroke-linecap="round"/>',
+'<g fill="#c98a6a"><ellipse cx="18" cy="24" rx="12" ry="8"/><ellipse cx="45" cy="22" rx="13" ry="9"/><ellipse cx="72" cy="25" rx="11" ry="7"/></g>',
+'<path d="M8 26c4-10 12-8 16-4 4-8 14-8 18 0 6-6 14-6 18 2 6-4 14 0 16 6-10 6-58 8-68-4z" fill="#c98a6a"/>',
+'<path d="M6 30c10-6 20 6 30 0s20 6 30 0 14 4 18 2" stroke="#c98a6a" stroke-width="5" fill="none" stroke-linecap="round" opacity=".8"/><ellipse cx="45" cy="34" rx="38" ry="5" fill="#c98a6a" opacity=".35"/>'];
+let bs=3,popB=-1;
+function db(){
+$('bt').innerHTML=B.map((b,i)=>`<button class="bk${i+1}${i===popB?' pop':''}" aria-pressed="${i===bs}" data-b="${i}" aria-label="Tipo ${i+1}: ${b[0]}" style="--bc:${b[3]}"><span class="bim"><img class="pp" src="img/b${i+1}.webp" alt="">${i===2||i===3?'<i class="spk s1"></i><i class="spk s2"></i><i class="spk s3"></i>':''}</span><em>${i+1}</em></button>`).join('');popB=-1;
+const b=B[bs];
+$('bdet').innerHTML=`<div class="bdi bk${bs+1}"><img class="pp" src="img/b${bs+1}.webp" alt="">${bs===2||bs===3?'<i class="spk s1"></i><i class="spk s2"></i><i class="spk s3"></i>':''}</div><div class="n">${bs+1}</div><div><span class="tag" style="background:${b[3]};color:#2b1422">${b[2]}</span><h3>${b[0]}</h3><p>${b[1]}${bs<2?' Revisá fibra, agua y movimiento: ¡esta guía es para vos!':bs>4?' Si dura más de dos días o tiene sangre o fiebre, consultá a tu médico.':''}</p></div>`;
+}
+$('bt').onclick=e=>{const b=e.target.closest('button');if(b){bs=+b.dataset.b;popB=bs;db()}};
+db();
+
+// hábitos
+
+
+const h=window.claude?.hot;
+const start=d=>{if(d&&d.q)st={...st,...d};draw()};
+h?.ready?h.ready(start):start(h?.data);
+}
+</script>
+<script>(()=>{const c=document.getElementById('portada');if(!c||matchMedia('(prefers-reduced-motion:reduce)').matches)return;const fs=[...c.querySelectorAll('.cf')];c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),nx=(e.clientX-r.left)/r.width-.5,ny=(e.clientY-r.top)/r.height-.5;fs.forEach(f=>{const k=+f.dataset.k*14;f.style.setProperty('--px',(-nx*k)+'px');f.style.setProperty('--py',(-ny*k)+'px')})});c.addEventListener('pointerleave',()=>fs.forEach(f=>{f.style.setProperty('--px','0px');f.style.setProperty('--py','0px')}))})()</script>
+</body>
+</html>
